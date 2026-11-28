@@ -71,4 +71,4 @@ def test_pick_names_in_prose():
 
 
 def test_candidate_count():
-    assert f"{S['candidates']:,} candidate points" in TEXT
+    assert f"{S['candidates']:,} candidate locations" in TEXT

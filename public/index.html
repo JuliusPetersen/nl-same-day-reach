@@ -138,7 +138,7 @@ footer { font-size: 0.82rem; color: var(--ink-3); border-top: 1px solid var(--ru
 <p class="note">Named towns use the municipality centre. Ranked picks are 2.5 km grid points named after their municipality. All numbers are in <a href="data/summary.json">summary.json</a>. The workbook has the same table with a scenario sheet.</p>
 
 <h3 class="sans">If Amazon adds sites one by one</h3>
-<p>Run the same search again after each pick and the next best areas are the Veluwe near Nunspeet, which covers Zwolle, Apeldoorn and Amersfoort, central Limburg near Roermond, Drenthe for Groningen and Assen, and the Achterhoek for Twente. Five sites would bring 79.9% of residents within 45 minutes.</p>
+<p>Run the same search again after each pick and the next best areas are the Veluwe near Nunspeet, which covers Zwolle, Apeldoorn and Amersfoort, central Limburg near Roermond, Drenthe for Groningen and Assen, and the Achterhoek for Twente. Five sites would bring 79.9% of residents within 45 minutes. Amazon already has a fulfilment centre in Almelo, run by Bleckmann. As a same-day origin it would add 0.97 million people and cover most of Twente without a new site.</p>
 
 <h2>What the zero-emission zones mean</h2>
 <p>26 Dutch municipalities have or plan a zone where delivery vans need to be zero-emission. The rules for older vans tighten during the expansion years.</p>
@@ -157,7 +157,7 @@ footer { font-size: 0.82rem; color: var(--ink-3); border-top: 1px solid var(--ru
   <li><strong>People.</strong> CBS counts residents in every 100 m square on 1 January 2025. Squares with 1 to 4 residents are hidden, so I count them as 2.5. The grid holds 17.8 million people.</li>
   <li><strong>Drive time.</strong> I sent 594 car routes from six places to the public OSRM router and fitted drive minutes against straight-line distance. Minutes = 12.8 + 0.88 per km. The fit is off by 4.9 minutes on average, 4.8% at the median. Times are free-flow, without traffic.</li>
   <li><strong>Threshold.</strong> Amazon doesn't publish how far same-day reaches. I took the smallest drive time that reaches Amsterdam, Rotterdam, The Hague, Utrecht and Haarlem from the DNL1 delivery station in Rozenburg near Schiphol and the Waddinxveen fulfilment centre that Dragonfly runs for Amazon. I assume both serve same-day. Utrecht is the furthest at 41 minutes, so the main case uses 45 minutes.</li>
-  <li><strong>Search.</strong> 5,828 candidate points on a 2.5 km grid. Each round picks the point that adds the most people not yet reached. The first pick is exact. For several sites this greedy method reaches at least 63% of the best possible choice among the candidate points and is easy to rerun.</li>
+  <li><strong>Search.</strong> 5,828 candidate locations on a 2.5 km grid. Residents across the border in Belgium and Germany are not counted. Each round picks the point that adds the most people not yet reached. The first pick is exact. For several sites this greedy method reaches at least 63% of the best possible choice among the candidate points and is easy to rerun.</li>
   <li><strong>Zones.</strong> The NDW publishes every zone polygon with its start date as open data. A resident counts as inside if their 100 m square's centre is inside.</li>
 </ol>
 <p><a class="dl" href="downloads/amazon-nl-same-day-reach.xlsx">Download the Excel model</a> <a class="dl" href="https://github.com/JuliusPetersen/nl-same-day-reach">Code on GitHub</a></p>

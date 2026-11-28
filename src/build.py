@@ -185,7 +185,7 @@ def main():
            "randstad_city_minutes": city_min, "zones": [], "thresholds": {}}
     for _, z in zones.iterrows():
         m = contains_xy(z.geometry, xy[:, 0], xy[:, 1])
-        out["zones"].append({"name": z.identification, "municipality": z.municipality,
+        out["zones"].append({"name": z.identification if not str(z.identification).isdigit() else f"ZE {z.municipality}", "municipality": z.municipality,
                              "start": z.start, "status": z.status,
                              "residents": float(pop[m].sum())})
     out["ze_total_pop"] = float(pop[cells.in_ze.to_numpy()].sum())

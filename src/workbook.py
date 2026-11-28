@@ -146,7 +146,7 @@ def write_workbook(out, cal_rows, path):
         sc[f"A{i}"], sc[f"B{i}"] = label, f
         if fmt:
             sc[f"B{i}"].number_format = fmt
-    sc["A16"] = "Fleet what-if (illustrative inputs, not Amazon data)"
+    sc["A16"] = "Fleet what-if: a rough proxy with illustrative inputs, not Amazon data"
     sc["A16"].font = BOLD
     fleet = [
         ("Same-day orders per 1,000 residents per day", 1.0, "0.0"),

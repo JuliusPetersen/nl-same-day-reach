@@ -25,7 +25,7 @@ I started with a second delivery station for next-day parcels, after the Valkens
 
 ## Decisions and trade-offs
 
-- **Straight-line distance with a calibrated line** instead of a full road network. It is transparent, runs in Excel, and is off by about 5 minutes on average.
+- **Straight-line distance with a calibrated line** instead of a full road network. It is transparent, the workbook refits it with LINEST, and it is off by about 5 minutes on average.
 - **Free-flow times.** Evening traffic shrinks every catchment. The threshold is calibrated on the Randstad cities, which absorbs part of that.
 - **Greedy search.** At least 63% of the optimum by construction and easy to explain.
 - **Residents, not orders.** Amazon has order density per postcode; the model runs the same way on it.
