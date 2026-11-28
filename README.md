@@ -6,7 +6,7 @@ Live page: https://nl-same-day-reach.bot-pulse.workers.dev
 
 ## What it finds (28 November 2026)
 
-- 39.3% of Dutch residents live within 45 minutes' drive of Amazon's two Randstad same-day origins, the DNL1 delivery station at Schiphol and the fulfilment centre in Waddinxveen.
+- 39.3% of Dutch residents live within 45 minutes' drive of the two Amazon sites I assume serve same-day today: the DNL1 delivery station near Schiphol and the fulfilment centre in Waddinxveen.
 - One more site adds the most people in north-east Brabant, in Bernheze between 's-Hertogenbosch, Oss and Uden: 2.53 million, lifting reach to 53.5%. Valkenswaard, where a station was rumoured in October, adds 1.20 million.
 - The ranking holds at 35 and 55 minutes. Five sites would reach 79.9%.
 - Today 10.7% of the people reached live inside a zone, but 23.7% live in a 2 km square that touches one. In the best new area the shares are 6.1% and 15.1%.

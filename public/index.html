@@ -43,6 +43,8 @@ a:hover { text-decoration-thickness: 2px; }
 .lead { font-size: 1.3rem; line-height: 1.5; }
 .t { color: var(--today); } .n { color: var(--new); }
 .swatch { display: inline-block; width: 0.75em; height: 0.75em; border-radius: 2px; margin-right: 0.35em; vertical-align: -0.02em; }
+.dot { display: inline-block; width: 0.7em; height: 0.7em; border-radius: 50%; border: 2px solid var(--ink); background: var(--paper); margin-right: 0.35em; vertical-align: -0.05em; }
+.dot.new { border-color: var(--new); }
 .swatch.t { background: var(--today); } .swatch.n { background: var(--new); } .swatch.z { background: var(--zone); }
 
 .hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1.6rem; align-items: start; margin: 2rem 0 0.6rem; }
@@ -107,18 +109,18 @@ footer { font-size: 0.82rem; color: var(--ink-3); border-top: 1px solid var(--ru
     <div class="mapwrap" id="map">
       <img src="img/reach-map.png" width="530" height="610" alt="Map of the Netherlands. A teal area covers the Randstad from Amsterdam to Rotterdam and Utrecht, reached today. An orange circle covers north-east Brabant from 's-Hertogenbosch to Eindhoven and Nijmegen, the area the best new site would add. Red specks mark residents inside zero-emission zones, largest in Rotterdam.">
     </div>
-    <p class="legend"><span><span class="swatch t"></span>reached today</span> <span><span class="swatch n"></span>added by the best new site</span> <span><span class="swatch z"></span>inside a zero-emission zone</span></p>
+    <p class="legend"><span><span class="swatch t"></span>reached today</span> <span><span class="swatch n"></span>added by the best new site</span> <span><span class="swatch z"></span>inside a zero-emission zone</span> <span><span class="dot"></span>Amazon sites today</span> <span><span class="dot new"></span>best new site</span></p>
   </div>
   <div class="kpis">
-    <div><b class="t">39.3%</b><span>of Dutch residents live within 45 minutes' drive of Amazon's two Randstad same-day origins</span></div>
+    <div><b class="t">39.3%</b><span>of Dutch residents live within 45 minutes' drive of the two Amazon sites I assume serve same-day today, near Schiphol and in Waddinxveen</span></div>
     <div><b class="n">+2.5 million</b><span>people one more site would add, best placed in north-east Brabant between 's-Hertogenbosch and Uden. That lifts reach to 53.5%.</span></div>
-    <div><b>23.7%</b><span>of the people reached today live in a 2 km square that touches a zero-emission zone, although only 10.7% live inside one</span></div>
+    <div><b>23.7%</b><span>of the people reached today live where van routes touch a zero-emission zone</span></div>
   </div>
 </div>
 
 <h2>The answer: north-east Brabant, not Valkenswaard</h2>
-<p>The best single site sits on the A50 and A59 corridor in the municipality of Bernheze, between 's-Hertogenbosch, Oss and Uden. Within 45 minutes it reaches 2.53 million people who are outside today's same-day area, including Eindhoven, Tilburg and Nijmegen. A site in 's-Hertogenbosch itself adds 2.25 million. Valkenswaard, south of Eindhoven, adds 1.20 million, about half, because a large part of its circle falls in Belgium.</p>
-<p>The result holds when I change the drive time. At 55 minutes the best site moves a few kilometres east to Boekel and adds 3.36 million. At 35 minutes the first pick is east of Utrecht, and the second is Boxtel, again in north-east Brabant.</p>
+<p>The best single site sits on the A50 and A59 corridor in the municipality of Bernheze, between 's-Hertogenbosch, Oss and Uden. Within 45 minutes it reaches 2.53 million people who are outside today's same-day area, including Eindhoven, Tilburg and Nijmegen. A site in 's-Hertogenbosch itself adds 2.25 million. Valkenswaard, south of Eindhoven, adds 1.20 million. That is about half, because much of its circle falls in Belgium.</p>
+<p>North-east Brabant stays near the top when I change the drive time. At 55 minutes the best site moves a few kilometres east to Boekel and adds 3.36 million. At 35 minutes the first pick is east of Utrecht, and the second is Boxtel, again in north-east Brabant.</p>
 
 <div class="controls" role="group" aria-label="Drive-time threshold">
   <span>Drive time:</span>
@@ -133,29 +135,29 @@ footer { font-size: 0.82rem; color: var(--ink-3); border-top: 1px solid var(--ru
   <tbody></tbody>
 </table>
 </div>
-<p class="note">Sites are the centre of each municipality, not a plot. All numbers are in <a href="data/summary.json">summary.json</a>. The workbook has the same table with a scenario sheet.</p>
+<p class="note">Named towns use the municipality centre. Ranked picks are 2.5 km grid points named after their municipality. All numbers are in <a href="data/summary.json">summary.json</a>. The workbook has the same table with a scenario sheet.</p>
 
 <h3 class="sans">If Amazon adds sites one by one</h3>
-<p>Run the same search again after each pick and the next best areas are the Veluwe near Nunspeet (Zwolle, Apeldoorn, Amersfoort), central Limburg near Roermond, Drenthe for Groningen and Assen, and the Achterhoek for Twente. Five sites would bring 79.9% of residents within 45 minutes.</p>
+<p>Run the same search again after each pick and the next best areas are the Veluwe near Nunspeet, which covers Zwolle, Apeldoorn and Amersfoort, central Limburg near Roermond, Drenthe for Groningen and Assen, and the Achterhoek for Twente. Five sites would bring 79.9% of residents within 45 minutes.</p>
 
 <h2>What the zero-emission zones mean</h2>
-<p>About 30 Dutch cities have or plan a zone where delivery vans need to be zero-emission. The rules for older vans tighten during the expansion years.</p>
+<p>26 Dutch municipalities have or plan a zone where delivery vans need to be zero-emission. The rules for older vans tighten during the expansion years.</p>
 <ul class="timeline">
   <li><b>1 Jan 2025</b><span>Vans registered from this date may enter only if they are zero-emission.</span></li>
   <li><b>1 Jan 2027</b><span>Euro 5 diesel vans lose access. New zones start in Alphen aan den Rijn, a larger part of Amersfoort and Venlo.</span></li>
-  <li><b>1 Jan 2028</b><span>Euro 6 vans registered before 2025 lose access, or on 1 Jan 2029 if the draft decree of 22 October 2026 passes. Almere and Deventer start zones.</span></li>
+  <li><b>1 Jan 2028</b><span>Euro 6 vans registered before 2025 lose access, or on 1 Jan 2029 if the draft decree of 22 October 2026 passes. Almere starts zones and Deventer plans one.</span></li>
   <li><b>2029 and 2030</b><span>Planned zones in Breda and Apeldoorn.</span></li>
 </ul>
 <p>In today's same-day area 752,000 people live inside a zone, 10.7% of everyone reached. That number understates the effect on vans. A van that serves one street inside the zone needs to be zero-emission for its whole route. As a rough stand-in for route areas I used 2 km squares. 23.7% of the people reached today live in a square that touches a zone.</p>
 <p>The best new area is less exposed. 6.1% of the people it adds live inside a zone and 15.1% in a square that touches one, spread over 's-Hertogenbosch, Eindhoven, Tilburg and Nijmegen. Eindhoven or Tilburg as the site would put more of the new routes into zones. There 16.9% and 20.4% of the people added live in squares that touch one.</p>
-<p>For a site that opens in 2027 or 2028 this mostly decides how many vans must be electric from the first day, and so how large the grid connection for charging must be. In December 2025, 14,000 Dutch companies were on the waiting list for a new or heavier grid connection. I did not model grid capacity. It is the first thing I would check next to the ranking.</p>
+<p>For a site that opens in 2027 or 2028 this sets a floor for how many vans must be electric, and so for the grid connection needed to charge them. In December 2025, 14,000 Dutch companies were on the waiting list for a new or heavier grid connection. I did not model grid capacity. It is the first thing I would check next to the ranking.</p>
 
 <h2>How it works</h2>
 <ol>
-  <li><strong>People.</strong> CBS counts residents in every 100 m square (1 January 2025). Squares with 1 to 4 residents are hidden, so I count them as 2.5. The grid holds 17.8 million people.</li>
+  <li><strong>People.</strong> CBS counts residents in every 100 m square on 1 January 2025. Squares with 1 to 4 residents are hidden, so I count them as 2.5. The grid holds 17.8 million people.</li>
   <li><strong>Drive time.</strong> I sent 594 car routes from six places to the public OSRM router and fitted drive minutes against straight-line distance. Minutes = 12.8 + 0.88 per km. The fit is off by 4.9 minutes on average, 4.8% at the median. Times are free-flow, without traffic.</li>
-  <li><strong>Threshold.</strong> Amazon doesn't publish how far same-day reaches. I took the smallest drive time that reaches Amsterdam, Rotterdam, The Hague, Utrecht and Haarlem from the delivery station at Schiphol (DNL1) and the fulfilment centre in Waddinxveen. Utrecht is the furthest at 41 minutes, so the main case uses 45 minutes.</li>
-  <li><strong>Search.</strong> 5,828 candidate points on a 2.5 km grid. Each round picks the point that adds the most people not yet reached. This greedy method gets at least 63% of the best possible answer and is easy to rerun.</li>
+  <li><strong>Threshold.</strong> Amazon doesn't publish how far same-day reaches. I took the smallest drive time that reaches Amsterdam, Rotterdam, The Hague, Utrecht and Haarlem from the DNL1 delivery station in Rozenburg near Schiphol and the Waddinxveen fulfilment centre that Dragonfly runs for Amazon. I assume both serve same-day. Utrecht is the furthest at 41 minutes, so the main case uses 45 minutes.</li>
+  <li><strong>Search.</strong> 5,828 candidate points on a 2.5 km grid. Each round picks the point that adds the most people not yet reached. The first pick is exact. For several sites this greedy method reaches at least 63% of the best possible coverage and is easy to rerun.</li>
   <li><strong>Zones.</strong> The NDW publishes every zone polygon with its start date as open data. A resident counts as inside if their 100 m square's centre is inside.</li>
 </ol>
 <p><a class="dl" href="downloads/amazon-nl-same-day-reach.xlsx">Download the Excel model</a> <a class="dl" href="https://github.com/JuliusPetersen/nl-same-day-reach">Code on GitHub</a></p>
@@ -165,18 +167,18 @@ footer { font-size: 0.82rem; color: var(--ink-3); border-top: 1px solid var(--ru
 <details>
   <summary>What I changed while building it</summary>
   <p>My first idea was a second delivery station for next-day parcels, because of the Valkenswaard news. Then I found that Amazon had announced the same-day expansion for 2027 and 2028, which is a sharper question with a date on it, so I reframed the work around it.</p>
-  <p>I also expected the zones to matter most in the new regions. The data says the opposite. Today's Randstad area has the most exposure, mainly Rotterdam, whose zone alone holds 413,000 residents. For the new region the zones are a smaller share, and the site choice can keep it smaller.</p>
+  <p>I also expected the zones to matter most in the new regions. The data showed the opposite. Today's Randstad area has the most exposure, mainly Rotterdam, whose zone alone holds 413,000 residents. For the new region the zones are a smaller share, and the site choice can keep it smaller.</p>
   <p>I first counted only people inside the zones. Thinking about how a route works changed that, and the 2 km route-area stand-in more than doubled the share in today's area.</p>
 </details>
 <details>
   <summary>What exists already and why this is different</summary>
-  <p>Drive-time tools such as Maptive draw catchments for any address. NDW and sites like milieuzonekaart.nl publish the zones. An Apify tool checks single vans against the rules. TNO and CE Delft estimated the zones' effects for the whole country, and there are academic depot location studies. I found nothing that puts Amazon's sites, the Dutch population grid and the zone rules into one model to rank where same-day should go next (17 searches across news, code, product directories, forums and papers on 28 November 2026).</p>
+  <p>Drive-time tools such as Maptive draw catchments for any address. NDW and sites like milieuzonekaart.nl publish the zones. An Apify tool checks single vans against the rules. TNO and CE Delft estimated the zones' effects for the whole country, and there are academic depot location studies. I found nothing that puts Amazon's sites, the Dutch population grid and the zone rules into one model to rank where same-day should go next. I ran 17 searches across news, code, product directories, forums and papers on 28 November 2026.</p>
 </details>
 <details>
   <summary>Not validated yet</summary>
   <ul>
     <li>Where same-day parcels really leave from, and the drive time Amazon allows for the 6 to 10 p.m. window.</li>
-    <li>Residents are a stand-in for orders. Amazon has order density per postcode, and the model runs the same way on it.</li>
+    <li>Residents are a stand-in for orders. With Amazon's order density per postcode the model runs the same way.</li>
     <li>Free-flow times. Evening traffic makes all catchments smaller, Randstad and Brabant alike.</li>
     <li>Grid capacity and available land near the best area.</li>
     <li>The 2 km squares are a rough stand-in for routes. Real routes would give a better share.</li>
