@@ -1,0 +1,2263 @@
+{
+ "as_of": "2026-11-28",
+ "calibration": {
+  "a": 12.840659727579423,
+  "b": 0.8832404168651424,
+  "mae_min": 4.9162265231788,
+  "median_abs_pct": 0.047653129440930156,
+  "n": 594,
+  "origins": [
+   "Arnhem",
+   "Breda",
+   "DNL1 Rozenburg",
+   "Eindhoven",
+   "Groningen",
+   "Zwolle"
+  ]
+ },
+ "total_pop": 17817512.5,
+ "secret_cells": 248771,
+ "threshold_min": 45,
+ "randstad_city_minutes": {
+  "Amsterdam": 26.506911045208028,
+  "Rotterdam": 26.344364346624413,
+  "The Hague": 33.38090845438079,
+  "Utrecht": 40.80380380667154,
+  "Haarlem": 23.80150081188195
+ },
+ "zones": [
+  {
+   "name": "ZE zone Almere Haven",
+   "municipality": "Almere",
+   "start": "2028-01-01",
+   "status": "DEFINITIVE",
+   "residents": 4122.5
+  },
+  {
+   "name": "ZE zone Almere Buiten",
+   "municipality": "Almere",
+   "start": "2028-01-01",
+   "status": "DEFINITIVE",
+   "residents": 2297.5
+  },
+  {
+   "name": "ZE zone Almere Stad",
+   "municipality": "Almere",
+   "start": "2028-01-01",
+   "status": "DEFINITIVE",
+   "residents": 5397.5
+  },
+  {
+   "name": "ZE zone Alphen aan den Rijn",
+   "municipality": "Alphen aan den Rijn",
+   "start": "2027-01-01",
+   "status": "DEFINITIVE",
+   "residents": 26070.0
+  },
+  {
+   "name": "ZE Amersfoort 2027",
+   "municipality": "Amersfoort",
+   "start": "2027-01-01",
+   "status": "DEFINITIVE",
+   "residents": 2695.0
+  },
+  {
+   "name": "ZE Amersfoort 2025",
+   "municipality": "Amersfoort",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 160.0
+  },
+  {
+   "name": "ZE Amsterdam",
+   "municipality": "Amsterdam",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 91310.0
+  },
+  {
+   "name": "ZE Apeldoorn",
+   "municipality": "Apeldoorn",
+   "start": "2030-01-01",
+   "status": "PLANNED",
+   "residents": 8152.5
+  },
+  {
+   "name": "Milieuzone Arnhem actualisering per 1 juni 2026",
+   "municipality": "Arnhem",
+   "start": "2026-06-01",
+   "status": "DEFINITIVE",
+   "residents": 5552.5
+  },
+  {
+   "name": "ZE Assen",
+   "municipality": "Assen",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 702.5
+  },
+  {
+   "name": "ZEZ Breda (voorlopig)",
+   "municipality": "Breda",
+   "start": "2029-01-01",
+   "status": "PLANNED",
+   "residents": 14897.5
+  },
+  {
+   "name": "ZE Delft",
+   "municipality": "Delft",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 12252.5
+  },
+  {
+   "name": "ZE Deventer",
+   "municipality": "Deventer",
+   "start": "2028-01-01",
+   "status": "PLANNED",
+   "residents": 5725.0
+  },
+  {
+   "name": "ZE Eindhoven",
+   "municipality": "Eindhoven",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 63312.5
+  },
+  {
+   "name": "ZE Enschede",
+   "municipality": "Enschede",
+   "start": "2025-07-01",
+   "status": "DEFINITIVE",
+   "residents": 2555.0
+  },
+  {
+   "name": "ZE Gouda",
+   "municipality": "Gouda",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 6525.0
+  },
+  {
+   "name": "ZE Den Haag",
+   "municipality": "'s-Gravenhage",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 74620.0
+  },
+  {
+   "name": "ZE Groningen",
+   "municipality": "Groningen",
+   "start": "2025-04-01",
+   "status": "DEFINITIVE",
+   "residents": 13057.5
+  },
+  {
+   "name": "ZE Haarlem",
+   "municipality": "Haarlem",
+   "start": "2025-06-01",
+   "status": "DEFINITIVE",
+   "residents": 69712.5
+  },
+  {
+   "name": "ZE Schiphol",
+   "municipality": "Haarlemmermeer",
+   "start": "2026-01-01",
+   "status": "DEFINITIVE",
+   "residents": 15.0
+  },
+  {
+   "name": "ZE 's-Hertogenbosch",
+   "municipality": "'s-Hertogenbosch",
+   "start": "2025-03-01",
+   "status": "DEFINITIVE",
+   "residents": 13485.0
+  },
+  {
+   "name": "ZE Leiden",
+   "municipality": "Leiden",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 24090.0
+  },
+  {
+   "name": "ZES Maastricht",
+   "municipality": "Maastricht",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 20177.5
+  },
+  {
+   "name": "ZE Nijmegen",
+   "municipality": "Nijmegen",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 13080.0
+  },
+  {
+   "name": "ZE Rotterdam",
+   "municipality": "Rotterdam",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 412702.5
+  },
+  {
+   "name": "ZE Tilburg",
+   "municipality": "Tilburg",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 81430.0
+  },
+  {
+   "name": "ZE Utrecht",
+   "municipality": "Utrecht",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 25117.5
+  },
+  {
+   "name": "494890",
+   "municipality": "Venlo",
+   "start": "2027-01-01",
+   "status": "DEFINITIVE",
+   "residents": 2810.0
+  },
+  {
+   "name": "ZE Zwolle",
+   "municipality": "Zwolle",
+   "start": "2025-01-01",
+   "status": "DEFINITIVE",
+   "residents": 4295.0
+  }
+ ],
+ "thresholds": {
+  "35": {
+   "radius_km": 25.088684631382733,
+   "today_share": 0.289854995190827,
+   "today": {
+    "pop": 5164495.0,
+    "ze_pop": 717297.5,
+    "ze_share": 0.13889015286102513,
+    "route_pop": 1459607.5,
+    "route_share": 0.2826234704458035,
+    "ze_by_year": {
+     "2025": 691212.5,
+     "2026": 691227.5,
+     "2027": 717297.5,
+     "2028": 717297.5,
+     "2029": 717297.5,
+     "2030": 717297.5
+    },
+    "ze_cities": [
+     "'s-Gravenhage",
+     "Alphen aan den Rijn",
+     "Amsterdam",
+     "Delft",
+     "Gouda",
+     "Haarlem",
+     "Haarlemmermeer",
+     "Leiden",
+     "Rotterdam"
+    ]
+   },
+   "picks": [
+    {
+     "rank": 1,
+     "gemeente": "Woudenberg",
+     "corop": "Utrecht",
+     "province": "Utrecht",
+     "x": 153836,
+     "y": 455950,
+     "added_pop": 1804275.0,
+     "cum_share": 0.39111913068673304,
+     "new_area": {
+      "pop": 1804275.0,
+      "ze_pop": 27812.5,
+      "ze_share": 0.015414778789264385,
+      "route_pop": 178965.0,
+      "route_share": 0.09918942511535105,
+      "ze_by_year": {
+       "2025": 25277.5,
+       "2026": 25277.5,
+       "2027": 27812.5,
+       "2028": 27812.5,
+       "2029": 27812.5,
+       "2030": 27812.5
+      },
+      "ze_cities": [
+       "Amersfoort",
+       "Utrecht"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1807655.0,
+      "ze_pop": 27812.5,
+      "ze_share": 0.015385955837811972,
+      "route_pop": 178965.0,
+      "route_share": 0.0990039581667962,
+      "ze_by_year": {
+       "2025": 25277.5,
+       "2026": 25277.5,
+       "2027": 27812.5,
+       "2028": 27812.5,
+       "2029": 27812.5,
+       "2030": 27812.5
+      },
+      "ze_cities": [
+       "Amersfoort",
+       "Utrecht"
+      ]
+     }
+    },
+    {
+     "rank": 2,
+     "gemeente": "Boxtel",
+     "corop": "Noordoost-Noord-Brabant",
+     "province": "Noord-Brabant",
+     "x": 153836,
+     "y": 400950,
+     "added_pop": 1500925.0,
+     "cum_share": 0.47535788174696103,
+     "new_area": {
+      "pop": 1500925.0,
+      "ze_pop": 158227.5,
+      "ze_share": 0.10541999100554658,
+      "route_pop": 302460.0,
+      "route_share": 0.20151573196528808,
+      "ze_by_year": {
+       "2025": 158227.5,
+       "2026": 158227.5,
+       "2027": 158227.5,
+       "2028": 158227.5,
+       "2029": 158227.5,
+       "2030": 158227.5
+      },
+      "ze_cities": [
+       "'s-Hertogenbosch",
+       "Eindhoven",
+       "Tilburg"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1500925.0,
+      "ze_pop": 158227.5,
+      "ze_share": 0.10541999100554658,
+      "route_pop": 302460.0,
+      "route_share": 0.20151573196528808,
+      "ze_by_year": {
+       "2025": 158227.5,
+       "2026": 158227.5,
+       "2027": 158227.5,
+       "2028": 158227.5,
+       "2029": 158227.5,
+       "2030": 158227.5
+      },
+      "ze_cities": [
+       "'s-Hertogenbosch",
+       "Eindhoven",
+       "Tilburg"
+      ]
+     }
+    },
+    {
+     "rank": 3,
+     "gemeente": "Rheden",
+     "corop": "Arnhem/Nijmegen",
+     "province": "Gelderland",
+     "x": 196336,
+     "y": 445950,
+     "added_pop": 1010470.0,
+     "cum_share": 0.5320700630910179,
+     "new_area": {
+      "pop": 1010470.0,
+      "ze_pop": 26785.0,
+      "ze_share": 0.026507466822369787,
+      "route_pop": 201585.0,
+      "route_share": 0.19949627401110373,
+      "ze_by_year": {
+       "2025": 13080.0,
+       "2026": 18632.5,
+       "2027": 18632.5,
+       "2028": 18632.5,
+       "2029": 18632.5,
+       "2030": 26785.0
+      },
+      "ze_cities": [
+       "Apeldoorn",
+       "Arnhem",
+       "Nijmegen"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1141947.5,
+      "ze_pop": 26785.0,
+      "ze_share": 0.02345554414716964,
+      "route_pop": 201585.0,
+      "route_share": 0.1765273797613288,
+      "ze_by_year": {
+       "2025": 13080.0,
+       "2026": 18632.5,
+       "2027": 18632.5,
+       "2028": 18632.5,
+       "2029": 18632.5,
+       "2030": 26785.0
+      },
+      "ze_cities": [
+       "Apeldoorn",
+       "Arnhem",
+       "Nijmegen"
+      ]
+     }
+    },
+    {
+     "rank": 4,
+     "gemeente": "Moerdijk",
+     "corop": "West-Noord-Brabant",
+     "province": "Noord-Brabant",
+     "x": 101336,
+     "y": 413450,
+     "added_pop": 855640.0,
+     "cum_share": 0.5800924792391755,
+     "new_area": {
+      "pop": 855640.0,
+      "ze_pop": 14897.5,
+      "ze_share": 0.017410943854892245,
+      "route_pop": 78442.5,
+      "route_share": 0.09167699032303304,
+      "ze_by_year": {
+       "2025": 0.0,
+       "2026": 0.0,
+       "2027": 0.0,
+       "2028": 0.0,
+       "2029": 14897.5,
+       "2030": 14897.5
+      },
+      "ze_cities": [
+       "Breda"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1564077.5,
+      "ze_pop": 263625.0,
+      "ze_share": 0.16854983208952243,
+      "route_pop": 374027.5,
+      "route_share": 0.23913616812466135,
+      "ze_by_year": {
+       "2025": 248727.5,
+       "2026": 248727.5,
+       "2027": 248727.5,
+       "2028": 248727.5,
+       "2029": 263625.0,
+       "2030": 263625.0
+      },
+      "ze_cities": [
+       "Breda",
+       "Rotterdam"
+      ]
+     }
+    },
+    {
+     "rank": 5,
+     "gemeente": "Edam-Volendam",
+     "corop": "Groot-Amsterdam",
+     "province": "Noord-Holland",
+     "x": 131336,
+     "y": 505950,
+     "added_pop": 843760.0,
+     "cum_share": 0.6274481356474424,
+     "new_area": {
+      "pop": 843760.0,
+      "ze_pop": 7695.0,
+      "ze_share": 0.00911989191239215,
+      "route_pop": 63410.0,
+      "route_share": 0.0751517019057552,
+      "ze_by_year": {
+       "2025": 0.0,
+       "2026": 0.0,
+       "2027": 0.0,
+       "2028": 7695.0,
+       "2029": 7695.0,
+       "2030": 7695.0
+      },
+      "ze_cities": [
+       "Almere"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1822720.0,
+      "ze_pop": 99005.0,
+      "ze_share": 0.05431717433286517,
+      "route_pop": 341230.0,
+      "route_share": 0.1872092257724719,
+      "ze_by_year": {
+       "2025": 91310.0,
+       "2026": 91310.0,
+       "2027": 91310.0,
+       "2028": 99005.0,
+       "2029": 99005.0,
+       "2030": 99005.0
+      },
+      "ze_cities": [
+       "Almere",
+       "Amsterdam"
+      ]
+     }
+    }
+   ]
+  },
+  "45": {
+   "radius_km": 36.41063028632988,
+   "today_share": 0.393252284795647,
+   "today": {
+    "pop": 7006777.5,
+    "ze_pop": 751935.0,
+    "ze_share": 0.10731538142890937,
+    "route_pop": 1658860.0,
+    "route_share": 0.23675077451795778,
+    "ze_by_year": {
+     "2025": 716330.0,
+     "2026": 716345.0,
+     "2027": 742415.0,
+     "2028": 751935.0,
+     "2029": 751935.0,
+     "2030": 751935.0
+    },
+    "ze_cities": [
+     "'s-Gravenhage",
+     "Almere",
+     "Alphen aan den Rijn",
+     "Amsterdam",
+     "Delft",
+     "Gouda",
+     "Haarlem",
+     "Haarlemmermeer",
+     "Leiden",
+     "Rotterdam",
+     "Utrecht"
+    ]
+   },
+   "picks": [
+    {
+     "rank": 1,
+     "gemeente": "Bernheze",
+     "corop": "Noordoost-Noord-Brabant",
+     "province": "Noord-Brabant",
+     "x": 163836,
+     "y": 415950,
+     "added_pop": 2527297.5,
+     "cum_share": 0.5350957379712796,
+     "new_area": {
+      "pop": 2527297.5,
+      "ze_pop": 154927.5,
+      "ze_share": 0.06130164731298947,
+      "route_pop": 380585.0,
+      "route_share": 0.15058971094617868,
+      "ze_by_year": {
+       "2025": 154927.5,
+       "2026": 154927.5,
+       "2027": 154927.5,
+       "2028": 154927.5,
+       "2029": 154927.5,
+       "2030": 154927.5
+      },
+      "ze_cities": [
+       "'s-Hertogenbosch",
+       "Eindhoven",
+       "Nijmegen",
+       "Tilburg"
+      ]
+     },
+     "full_catchment": {
+      "pop": 2551247.5,
+      "ze_pop": 154927.5,
+      "ze_share": 0.060726174155976635,
+      "route_pop": 380585.0,
+      "route_share": 0.14917604034888815,
+      "ze_by_year": {
+       "2025": 154927.5,
+       "2026": 154927.5,
+       "2027": 154927.5,
+       "2028": 154927.5,
+       "2029": 154927.5,
+       "2030": 154927.5
+      },
+      "ze_cities": [
+       "'s-Hertogenbosch",
+       "Eindhoven",
+       "Nijmegen",
+       "Tilburg"
+      ]
+     }
+    },
+    {
+     "rank": 2,
+     "gemeente": "Nunspeet",
+     "corop": "Veluwe",
+     "province": "Gelderland",
+     "x": 181336,
+     "y": 475950,
+     "added_pop": 1665180.0,
+     "cum_share": 0.6285532281792983,
+     "new_area": {
+      "pop": 1665180.0,
+      "ze_pop": 27417.5,
+      "ze_share": 0.016465186946756506,
+      "route_pop": 205447.5,
+      "route_share": 0.12337855366987353,
+      "ze_by_year": {
+       "2025": 4455.0,
+       "2026": 10007.5,
+       "2027": 12542.5,
+       "2028": 19265.0,
+       "2029": 19265.0,
+       "2030": 27417.5
+      },
+      "ze_cities": [
+       "Almere",
+       "Amersfoort",
+       "Apeldoorn",
+       "Arnhem",
+       "Deventer",
+       "Zwolle"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1973315.0,
+      "ze_pop": 27417.5,
+      "ze_share": 0.013894132462379296,
+      "route_pop": 205607.5,
+      "route_share": 0.10419395788305466,
+      "ze_by_year": {
+       "2025": 4455.0,
+       "2026": 10007.5,
+       "2027": 12542.5,
+       "2028": 19265.0,
+       "2029": 19265.0,
+       "2030": 27417.5
+      },
+      "ze_cities": [
+       "Almere",
+       "Amersfoort",
+       "Apeldoorn",
+       "Arnhem",
+       "Deventer",
+       "Zwolle"
+      ]
+     }
+    },
+    {
+     "rank": 3,
+     "gemeente": "Leudal",
+     "corop": "Midden-Limburg",
+     "province": "Limburg",
+     "x": 183836,
+     "y": 350950,
+     "added_pop": 1052422.5,
+     "cum_share": 0.6876199750105408,
+     "new_area": {
+      "pop": 1052422.5,
+      "ze_pop": 22987.5,
+      "ze_share": 0.021842463459304604,
+      "route_pop": 88282.5,
+      "route_share": 0.08388503666540767,
+      "ze_by_year": {
+       "2025": 20177.5,
+       "2026": 20177.5,
+       "2027": 22987.5,
+       "2028": 22987.5,
+       "2029": 22987.5,
+       "2030": 22987.5
+      },
+      "ze_cities": [
+       "Maastricht",
+       "Venlo"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1123427.5,
+      "ze_pop": 22987.5,
+      "ze_share": 0.020461934570766695,
+      "route_pop": 90660.0,
+      "route_share": 0.08069946658774153,
+      "ze_by_year": {
+       "2025": 20177.5,
+       "2026": 20177.5,
+       "2027": 22987.5,
+       "2028": 22987.5,
+       "2029": 22987.5,
+       "2030": 22987.5
+      },
+      "ze_cities": [
+       "Maastricht",
+       "Venlo"
+      ]
+     }
+    },
+    {
+     "rank": 4,
+     "gemeente": "Midden-Drenthe",
+     "corop": "Noord-Drenthe",
+     "province": "Drenthe",
+     "x": 228836,
+     "y": 550950,
+     "added_pop": 1044347.5,
+     "cum_share": 0.7462335160421524,
+     "new_area": {
+      "pop": 1044347.5,
+      "ze_pop": 13760.0,
+      "ze_share": 0.013175691041535504,
+      "route_pop": 126497.5,
+      "route_share": 0.12112587045978469,
+      "ze_by_year": {
+       "2025": 13760.0,
+       "2026": 13760.0,
+       "2027": 13760.0,
+       "2028": 13760.0,
+       "2029": 13760.0,
+       "2030": 13760.0
+      },
+      "ze_cities": [
+       "Assen",
+       "Groningen"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1044347.5,
+      "ze_pop": 13760.0,
+      "ze_share": 0.013175691041535504,
+      "route_pop": 126497.5,
+      "route_share": 0.12112587045978469,
+      "ze_by_year": {
+       "2025": 13760.0,
+       "2026": 13760.0,
+       "2027": 13760.0,
+       "2028": 13760.0,
+       "2029": 13760.0,
+       "2030": 13760.0
+      },
+      "ze_cities": [
+       "Assen",
+       "Groningen"
+      ]
+     }
+    },
+    {
+     "rank": 5,
+     "gemeente": "Berkelland",
+     "corop": "Achterhoek",
+     "province": "Gelderland",
+     "x": 231336,
+     "y": 463450,
+     "added_pop": 945357.5,
+     "cum_share": 0.7992912871535799,
+     "new_area": {
+      "pop": 945357.5,
+      "ze_pop": 2555.0,
+      "ze_share": 0.0027026812607928745,
+      "route_pop": 44950.0,
+      "route_share": 0.047548149774027285,
+      "ze_by_year": {
+       "2025": 2555.0,
+       "2026": 2555.0,
+       "2027": 2555.0,
+       "2028": 2555.0,
+       "2029": 2555.0,
+       "2030": 2555.0
+      },
+      "ze_cities": [
+       "Enschede"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1282067.5,
+      "ze_pop": 8280.0,
+      "ze_share": 0.006458318302273476,
+      "route_pop": 96622.5,
+      "route_share": 0.07536459663785253,
+      "ze_by_year": {
+       "2025": 2555.0,
+       "2026": 2555.0,
+       "2027": 2555.0,
+       "2028": 8280.0,
+       "2029": 8280.0,
+       "2030": 8280.0
+      },
+      "ze_cities": [
+       "Deventer",
+       "Enschede"
+      ]
+     }
+    }
+   ]
+  },
+  "55": {
+   "radius_km": 47.73257594127701,
+   "today_share": 0.45885543787327215,
+   "today": {
+    "pop": 8175662.5,
+    "ze_pop": 756927.5,
+    "ze_share": 0.09258301697263066,
+    "route_pop": 1717447.5,
+    "route_share": 0.21006829721750378,
+    "ze_by_year": {
+     "2025": 716490.0,
+     "2026": 716505.0,
+     "2027": 745110.0,
+     "2028": 756927.5,
+     "2029": 756927.5,
+     "2030": 756927.5
+    },
+    "ze_cities": [
+     "'s-Gravenhage",
+     "Almere",
+     "Alphen aan den Rijn",
+     "Amersfoort",
+     "Amsterdam",
+     "Delft",
+     "Gouda",
+     "Haarlem",
+     "Haarlemmermeer",
+     "Leiden",
+     "Rotterdam",
+     "Utrecht"
+    ]
+   },
+   "picks": [
+    {
+     "rank": 1,
+     "gemeente": "Boekel",
+     "corop": "Noordoost-Noord-Brabant",
+     "province": "Noord-Brabant",
+     "x": 173836,
+     "y": 403450,
+     "added_pop": 3359117.5,
+     "cum_share": 0.6473844202438471,
+     "new_area": {
+      "pop": 3359117.5,
+      "ze_pop": 179670.0,
+      "ze_share": 0.053487262651574406,
+      "route_pop": 474567.5,
+      "route_share": 0.14127743373073434,
+      "ze_by_year": {
+       "2025": 171307.5,
+       "2026": 176860.0,
+       "2027": 179670.0,
+       "2028": 179670.0,
+       "2029": 179670.0,
+       "2030": 179670.0
+      },
+      "ze_cities": [
+       "'s-Hertogenbosch",
+       "Arnhem",
+       "Eindhoven",
+       "Nijmegen",
+       "Tilburg",
+       "Venlo"
+      ]
+     },
+     "full_catchment": {
+      "pop": 3430712.5,
+      "ze_pop": 179670.0,
+      "ze_share": 0.05237104537322786,
+      "route_pop": 474567.5,
+      "route_share": 0.1383291371690283,
+      "ze_by_year": {
+       "2025": 171307.5,
+       "2026": 176860.0,
+       "2027": 179670.0,
+       "2028": 179670.0,
+       "2029": 179670.0,
+       "2030": 179670.0
+      },
+      "ze_cities": [
+       "'s-Hertogenbosch",
+       "Arnhem",
+       "Eindhoven",
+       "Nijmegen",
+       "Tilburg",
+       "Venlo"
+      ]
+     }
+    },
+    {
+     "rank": 2,
+     "gemeente": "Deventer",
+     "corop": "Zuidwest-Overijssel",
+     "province": "Overijssel",
+     "x": 213836,
+     "y": 475950,
+     "added_pop": 2046960.0,
+     "cum_share": 0.7622691439110819,
+     "new_area": {
+      "pop": 2046960.0,
+      "ze_pop": 20727.5,
+      "ze_share": 0.01012599171454254,
+      "route_pop": 176642.5,
+      "route_share": 0.08629504240434596,
+      "ze_by_year": {
+       "2025": 6850.0,
+       "2026": 6850.0,
+       "2027": 6850.0,
+       "2028": 12575.0,
+       "2029": 12575.0,
+       "2030": 20727.5
+      },
+      "ze_cities": [
+       "Apeldoorn",
+       "Deventer",
+       "Enschede",
+       "Zwolle"
+      ]
+     },
+     "full_catchment": {
+      "pop": 2420235.0,
+      "ze_pop": 26280.0,
+      "ze_share": 0.010858449696000595,
+      "route_pop": 217192.5,
+      "route_share": 0.0897402524961419,
+      "ze_by_year": {
+       "2025": 6850.0,
+       "2026": 12402.5,
+       "2027": 12402.5,
+       "2028": 18127.5,
+       "2029": 18127.5,
+       "2030": 26280.0
+      },
+      "ze_cities": [
+       "Apeldoorn",
+       "Arnhem",
+       "Deventer",
+       "Enschede",
+       "Zwolle"
+      ]
+     }
+    },
+    {
+     "rank": 3,
+     "gemeente": "Noordenveld",
+     "corop": "Noord-Drenthe",
+     "province": "Drenthe",
+     "x": 223836,
+     "y": 560950,
+     "added_pop": 1479485.0,
+     "cum_share": 0.8453045844643017,
+     "new_area": {
+      "pop": 1479485.0,
+      "ze_pop": 13760.0,
+      "ze_share": 0.009300533631635332,
+      "route_pop": 126497.5,
+      "route_share": 0.085501035833415,
+      "ze_by_year": {
+       "2025": 13760.0,
+       "2026": 13760.0,
+       "2027": 13760.0,
+       "2028": 13760.0,
+       "2029": 13760.0,
+       "2030": 13760.0
+      },
+      "ze_cities": [
+       "Assen",
+       "Groningen"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1532487.5,
+      "ze_pop": 13760.0,
+      "ze_share": 0.008978866059266389,
+      "route_pop": 126497.5,
+      "route_share": 0.08254390329448037,
+      "ze_by_year": {
+       "2025": 13760.0,
+       "2026": 13760.0,
+       "2027": 13760.0,
+       "2028": 13760.0,
+       "2029": 13760.0,
+       "2030": 13760.0
+      },
+      "ze_cities": [
+       "Assen",
+       "Groningen"
+      ]
+     }
+    },
+    {
+     "rank": 4,
+     "gemeente": "Tholen",
+     "corop": "Overig Zeeland",
+     "province": "Zeeland",
+     "x": 71336,
+     "y": 395950,
+     "added_pop": 846402.5,
+     "cum_share": 0.8928085500150484,
+     "new_area": {
+      "pop": 846402.5,
+      "ze_pop": 14897.5,
+      "ze_share": 0.017600964080328213,
+      "route_pop": 77742.5,
+      "route_share": 0.09185050847557752,
+      "ze_by_year": {
+       "2025": 0.0,
+       "2026": 0.0,
+       "2027": 0.0,
+       "2028": 0.0,
+       "2029": 14897.5,
+       "2030": 14897.5
+      },
+      "ze_cities": [
+       "Breda"
+      ]
+     },
+     "full_catchment": {
+      "pop": 2271297.5,
+      "ze_pop": 380320.0,
+      "ze_share": 0.16744614036690483,
+      "route_pop": 493827.5,
+      "route_share": 0.21742087947527788,
+      "ze_by_year": {
+       "2025": 365422.5,
+       "2026": 365422.5,
+       "2027": 365422.5,
+       "2028": 365422.5,
+       "2029": 380320.0,
+       "2030": 380320.0
+      },
+      "ze_cities": [
+       "Breda",
+       "Rotterdam"
+      ]
+     }
+    },
+    {
+     "rank": 5,
+     "gemeente": "Sittard-Geleen",
+     "corop": "Zuid-Limburg",
+     "province": "Limburg",
+     "x": 181336,
+     "y": 338450,
+     "added_pop": 752662.5,
+     "cum_share": 0.9350513995710681,
+     "new_area": {
+      "pop": 752662.5,
+      "ze_pop": 20177.5,
+      "ze_share": 0.02680816434989122,
+      "route_pop": 67960.0,
+      "route_share": 0.09029279391493532,
+      "ze_by_year": {
+       "2025": 20177.5,
+       "2026": 20177.5,
+       "2027": 20177.5,
+       "2028": 20177.5,
+       "2029": 20177.5,
+       "2030": 20177.5
+      },
+      "ze_cities": [
+       "Maastricht"
+      ]
+     },
+     "full_catchment": {
+      "pop": 1241092.5,
+      "ze_pop": 27245.0,
+      "ze_share": 0.02195243303782756,
+      "route_pop": 118115.0,
+      "route_share": 0.09517018272207753,
+      "ze_by_year": {
+       "2025": 24435.0,
+       "2026": 24435.0,
+       "2027": 27245.0,
+       "2028": 27245.0,
+       "2029": 27245.0,
+       "2030": 27245.0
+      },
+      "ze_cities": [
+       "Eindhoven",
+       "Maastricht",
+       "Venlo"
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "ze_total_pop": 1006160.0,
+ "candidates": 5828,
+ "named": [
+  {
+   "threshold": 35,
+   "place": "'s-Hertogenbosch",
+   "gemeente": "'s-Hertogenbosch",
+   "corop": "Noordoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 151532,
+   "y": 414381,
+   "added_pop": 1019660.0,
+   "added_share": 0.05722796602499928,
+   "full_pop": 1019660.0,
+   "full_ze_share": 0.05542778965537532,
+   "full_route_share": 0.10634181982229371,
+   "new_ze": 0.05542778965537532,
+   "new_route": 0.10634181982229371
+  },
+  {
+   "threshold": 35,
+   "place": "Eindhoven",
+   "gemeente": "Eindhoven",
+   "corop": "Zuidoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 159561,
+   "y": 384577,
+   "added_pop": 1018415.0,
+   "added_share": 0.0571580909512481,
+   "full_pop": 1018415.0,
+   "full_ze_share": 0.062167682133511384,
+   "full_route_share": 0.1328142260276999,
+   "new_ze": 0.062167682133511384,
+   "new_route": 0.1328142260276999
+  },
+  {
+   "threshold": 35,
+   "place": "Valkenswaard",
+   "gemeente": "Valkenswaard",
+   "corop": "Zuidoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 159895,
+   "y": 370788,
+   "added_pop": 798407.5,
+   "added_share": 0.04481026742649963,
+   "full_pop": 798407.5,
+   "full_ze_share": 0.0792984785338314,
+   "full_route_share": 0.1694122362327508,
+   "new_ze": 0.0792984785338314,
+   "new_route": 0.1694122362327508
+  },
+  {
+   "threshold": 35,
+   "place": "Tilburg",
+   "gemeente": "Tilburg",
+   "corop": "Midden-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 132590,
+   "y": 398396,
+   "added_pop": 1107970.0,
+   "added_share": 0.06218432567396824,
+   "full_pop": 1107970.0,
+   "full_ze_share": 0.09911143803532586,
+   "full_route_share": 0.22170501006344936,
+   "new_ze": 0.09911143803532586,
+   "new_route": 0.22170501006344936
+  },
+  {
+   "threshold": 35,
+   "place": "Breda",
+   "gemeente": "Breda",
+   "corop": "West-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 111880,
+   "y": 399089,
+   "added_pop": 977507.5,
+   "added_share": 0.054862175626367596,
+   "full_pop": 977507.5,
+   "full_ze_share": 0.09854400094116925,
+   "full_route_share": 0.20875031649373535,
+   "new_ze": 0.09854400094116925,
+   "new_route": 0.20875031649373535
+  },
+  {
+   "threshold": 35,
+   "place": "Venlo",
+   "gemeente": "Venlo",
+   "corop": "Noord-Limburg",
+   "province": "Limburg",
+   "x": 208047,
+   "y": 373511,
+   "added_pop": 358220.0,
+   "added_share": 0.020104938890880532,
+   "full_pop": 358220.0,
+   "full_ze_share": 0.007844341466138128,
+   "full_route_share": 0.06836580872089777,
+   "new_ze": 0.007844341466138128,
+   "new_route": 0.06836580872089777
+  },
+  {
+   "threshold": 35,
+   "place": "Nijmegen",
+   "gemeente": "Nijmegen",
+   "corop": "Arnhem/Nijmegen",
+   "province": "Gelderland",
+   "x": 185742,
+   "y": 427990,
+   "added_pop": 1146255.0,
+   "added_share": 0.06433305434751344,
+   "full_pop": 1146255.0,
+   "full_ze_share": 0.016255109028968248,
+   "full_route_share": 0.12878242624895855,
+   "new_ze": 0.016255109028968248,
+   "new_route": 0.12878242624895855
+  },
+  {
+   "threshold": 35,
+   "place": "Arnhem",
+   "gemeente": "Arnhem",
+   "corop": "Arnhem/Nijmegen",
+   "province": "Gelderland",
+   "x": 189998,
+   "y": 445006,
+   "added_pop": 1180055.0,
+   "added_share": 0.06623006438188271,
+   "full_pop": 1180055.0,
+   "full_ze_share": 0.020602853256839724,
+   "full_route_share": 0.1543932274343145,
+   "new_ze": 0.020602853256839724,
+   "new_route": 0.1543932274343145
+  },
+  {
+   "threshold": 35,
+   "place": "Apeldoorn",
+   "gemeente": "Apeldoorn",
+   "corop": "Veluwe",
+   "province": "Gelderland",
+   "x": 190245,
+   "y": 466525,
+   "added_pop": 845195.0,
+   "added_share": 0.04743619514789171,
+   "full_pop": 845195.0,
+   "full_ze_share": 0.022988777737681838,
+   "full_route_share": 0.1782014801318039,
+   "new_ze": 0.022988777737681838,
+   "new_route": 0.1782014801318039
+  },
+  {
+   "threshold": 35,
+   "place": "Zwolle",
+   "gemeente": "Zwolle",
+   "corop": "Noord-Overijssel",
+   "province": "Overijssel",
+   "x": 204446,
+   "y": 502710,
+   "added_pop": 495997.5,
+   "added_share": 0.027837640074617597,
+   "full_pop": 495997.5,
+   "full_ze_share": 0.008659317839303626,
+   "full_route_share": 0.043604050423641245,
+   "new_ze": 0.008659317839303626,
+   "new_route": 0.043604050423641245
+  },
+  {
+   "threshold": 35,
+   "place": "Amersfoort",
+   "gemeente": "Amersfoort",
+   "corop": "Utrecht",
+   "province": "Utrecht",
+   "x": 155555,
+   "y": 465299,
+   "added_pop": 1634925.0,
+   "added_share": 0.09175944172902924,
+   "full_pop": 1637162.5,
+   "full_ze_share": 0.021755629022775686,
+   "full_route_share": 0.14153909584418162,
+   "new_ze": 0.02178540300013762,
+   "new_route": 0.14173280119883175
+  },
+  {
+   "threshold": 35,
+   "place": "Almere",
+   "gemeente": "Almere",
+   "corop": "Flevoland",
+   "province": "Flevoland",
+   "x": 145711,
+   "y": 487974,
+   "added_pop": 914572.5,
+   "added_share": 0.051329976617106345,
+   "full_pop": 1521600.0,
+   "full_ze_share": 0.05908254468980021,
+   "full_route_share": 0.1974467665615142,
+   "new_ze": 0.012921337564818535,
+   "new_route": 0.08617140795289603
+  },
+  {
+   "threshold": 35,
+   "place": "Groningen",
+   "gemeente": "Groningen",
+   "corop": "Overig Groningen",
+   "province": "Groningen",
+   "x": 233714,
+   "y": 582460,
+   "added_pop": 579020.0,
+   "added_share": 0.03249724112723367,
+   "full_pop": 579020.0,
+   "full_ze_share": 0.022551034506580084,
+   "full_route_share": 0.20793754965286174,
+   "new_ze": 0.022551034506580084,
+   "new_route": 0.20793754965286174
+  },
+  {
+   "threshold": 35,
+   "place": "Enschede",
+   "gemeente": "Enschede",
+   "corop": "Twente",
+   "province": "Overijssel",
+   "x": 256221,
+   "y": 471065,
+   "added_pop": 540260.0,
+   "added_share": 0.03032185328900429,
+   "full_pop": 540260.0,
+   "full_ze_share": 0.004729204457113242,
+   "full_route_share": 0.08320068115351868,
+   "new_ze": 0.004729204457113242,
+   "new_route": 0.08320068115351868
+  },
+  {
+   "threshold": 35,
+   "place": "Almelo",
+   "gemeente": "Almelo",
+   "corop": "Twente",
+   "province": "Overijssel",
+   "x": 241699,
+   "y": 484719,
+   "added_pop": 641320.0,
+   "added_share": 0.03599380104265396,
+   "full_pop": 641320.0,
+   "full_ze_share": 0.003983970560718518,
+   "full_route_share": 0.07008981475706355,
+   "new_ze": 0.003983970560718518,
+   "new_route": 0.07008981475706355
+  },
+  {
+   "threshold": 35,
+   "place": "Maastricht",
+   "gemeente": "Maastricht",
+   "corop": "Zuid-Limburg",
+   "province": "Limburg",
+   "x": 177089,
+   "y": 318918,
+   "added_pop": 568535.0,
+   "added_share": 0.03190877514467858,
+   "full_pop": 568535.0,
+   "full_ze_share": 0.03549033920515008,
+   "full_route_share": 0.11953529685947215,
+   "new_ze": 0.03549033920515008,
+   "new_route": 0.11953529685947215
+  },
+  {
+   "threshold": 35,
+   "place": "Middelburg",
+   "gemeente": "Middelburg (Z.)",
+   "corop": "Overig Zeeland",
+   "province": "Zeeland",
+   "x": 35245,
+   "y": 390974,
+   "added_pop": 265075.0,
+   "added_share": 0.014877217007705201,
+   "full_pop": 265075.0,
+   "full_ze_share": 0.0,
+   "full_route_share": 0.0,
+   "new_ze": 0.0,
+   "new_route": 0.0
+  },
+  {
+   "threshold": 45,
+   "place": "'s-Hertogenbosch",
+   "gemeente": "'s-Hertogenbosch",
+   "corop": "Noordoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 151532,
+   "y": 414381,
+   "added_pop": 2253490.0,
+   "added_share": 0.12647612847191772,
+   "full_pop": 2402760.0,
+   "full_ze_share": 0.06585239474604206,
+   "full_route_share": 0.12689261515923356,
+   "new_ze": 0.07021442296171716,
+   "new_route": 0.1352979156774603
+  },
+  {
+   "threshold": 45,
+   "place": "Eindhoven",
+   "gemeente": "Eindhoven",
+   "corop": "Zuidoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 159561,
+   "y": 384577,
+   "added_pop": 1785500.0,
+   "added_share": 0.10021039693391544,
+   "full_pop": 1785500.0,
+   "full_ze_share": 0.08861803416409969,
+   "full_route_share": 0.16939792775133017,
+   "new_ze": 0.08861803416409969,
+   "new_route": 0.16939792775133017
+  },
+  {
+   "threshold": 45,
+   "place": "Valkenswaard",
+   "gemeente": "Valkenswaard",
+   "corop": "Zuidoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 159895,
+   "y": 370788,
+   "added_pop": 1200472.5,
+   "added_share": 0.06737598752912338,
+   "full_pop": 1200472.5,
+   "full_ze_share": 0.07553692400284055,
+   "full_route_share": 0.14863105985351602,
+   "new_ze": 0.07553692400284055,
+   "new_route": 0.14863105985351602
+  },
+  {
+   "threshold": 45,
+   "place": "Tilburg",
+   "gemeente": "Tilburg",
+   "corop": "Midden-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 132590,
+   "y": 398396,
+   "added_pop": 1869197.5,
+   "added_share": 0.10490788206266166,
+   "full_pop": 2078860.0,
+   "full_ze_share": 0.08327881627430418,
+   "full_route_share": 0.18322662420749833,
+   "new_ze": 0.09261996124005088,
+   "new_route": 0.2037786269241212
+  },
+  {
+   "threshold": 45,
+   "place": "Breda",
+   "gemeente": "Breda",
+   "corop": "West-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 111880,
+   "y": 399089,
+   "added_pop": 1203490.0,
+   "added_share": 0.06754534338056449,
+   "full_pop": 1772885.0,
+   "full_ze_share": 0.056182437101109206,
+   "full_route_share": 0.12591200218852322,
+   "new_ze": 0.08004013327904677,
+   "new_route": 0.16955271751323234
+  },
+  {
+   "threshold": 45,
+   "place": "Venlo",
+   "gemeente": "Venlo",
+   "corop": "Noord-Limburg",
+   "province": "Limburg",
+   "x": 208047,
+   "y": 373511,
+   "added_pop": 623357.5,
+   "added_share": 0.0349856636834126,
+   "full_pop": 623357.5,
+   "full_ze_share": 0.004507846620919777,
+   "full_route_share": 0.03928724688481329,
+   "new_ze": 0.004507846620919777,
+   "new_route": 0.03928724688481329
+  },
+  {
+   "threshold": 45,
+   "place": "Nijmegen",
+   "gemeente": "Nijmegen",
+   "corop": "Arnhem/Nijmegen",
+   "province": "Gelderland",
+   "x": 185742,
+   "y": 427990,
+   "added_pop": 1765932.5,
+   "added_share": 0.09911217966032015,
+   "full_pop": 1765932.5,
+   "full_ze_share": 0.01055108278487428,
+   "full_route_share": 0.08359181339037591,
+   "new_ze": 0.01055108278487428,
+   "new_route": 0.08359181339037591
+  },
+  {
+   "threshold": 45,
+   "place": "Arnhem",
+   "gemeente": "Arnhem",
+   "corop": "Arnhem/Nijmegen",
+   "province": "Gelderland",
+   "x": 189998,
+   "y": 445006,
+   "added_pop": 1933467.5,
+   "added_share": 0.10851500735582478,
+   "full_pop": 1933467.5,
+   "full_ze_share": 0.016814350383443217,
+   "full_route_share": 0.1328830197559566,
+   "new_ze": 0.016814350383443217,
+   "new_route": 0.1328830197559566
+  },
+  {
+   "threshold": 45,
+   "place": "Apeldoorn",
+   "gemeente": "Apeldoorn",
+   "corop": "Veluwe",
+   "province": "Gelderland",
+   "x": 190245,
+   "y": 466525,
+   "added_pop": 1861830.0,
+   "added_share": 0.10449438438727067,
+   "full_pop": 1861830.0,
+   "full_ze_share": 0.012979165659592982,
+   "full_route_share": 0.10057846312498993,
+   "new_ze": 0.012979165659592982,
+   "new_route": 0.10057846312498993
+  },
+  {
+   "threshold": 45,
+   "place": "Zwolle",
+   "gemeente": "Zwolle",
+   "corop": "Noord-Overijssel",
+   "province": "Overijssel",
+   "x": 204446,
+   "y": 502710,
+   "added_pop": 1125722.5,
+   "added_share": 0.06318067687619133,
+   "full_pop": 1125722.5,
+   "full_ze_share": 0.01614296596186005,
+   "full_route_share": 0.11564795053843198,
+   "new_ze": 0.01614296596186005,
+   "new_route": 0.11564795053843198
+  },
+  {
+   "threshold": 45,
+   "place": "Amersfoort",
+   "gemeente": "Amersfoort",
+   "corop": "Utrecht",
+   "province": "Utrecht",
+   "x": 155555,
+   "y": 465299,
+   "added_pop": 1419840.0,
+   "added_share": 0.07968789133724474,
+   "full_pop": 2654345.0,
+   "full_ze_share": 0.014930237026460388,
+   "full_route_share": 0.09712000512367458,
+   "new_ze": 0.0035162412666215914,
+   "new_route": 0.042904482195176924
+  },
+  {
+   "threshold": 45,
+   "place": "Almere",
+   "gemeente": "Almere",
+   "corop": "Flevoland",
+   "province": "Flevoland",
+   "x": 145711,
+   "y": 487974,
+   "added_pop": 1032880.0,
+   "added_share": 0.05796993267157803,
+   "full_pop": 3383502.5,
+   "full_ze_share": 0.0387039761312427,
+   "full_route_share": 0.1583011982405806,
+   "new_ze": 0.004833572147780962,
+   "new_route": 0.058978293703043916
+  },
+  {
+   "threshold": 45,
+   "place": "Groningen",
+   "gemeente": "Groningen",
+   "corop": "Overig Groningen",
+   "province": "Groningen",
+   "x": 233714,
+   "y": 582460,
+   "added_pop": 846630.0,
+   "added_share": 0.047516733887516566,
+   "full_pop": 846630.0,
+   "full_ze_share": 0.016252672359826605,
+   "full_route_share": 0.1494129667032824,
+   "new_ze": 0.016252672359826605,
+   "new_route": 0.1494129667032824
+  },
+  {
+   "threshold": 45,
+   "place": "Enschede",
+   "gemeente": "Enschede",
+   "corop": "Twente",
+   "province": "Overijssel",
+   "x": 256221,
+   "y": 471065,
+   "added_pop": 745370.0,
+   "added_share": 0.04183356122242092,
+   "full_pop": 745370.0,
+   "full_ze_share": 0.003427827790224989,
+   "full_route_share": 0.06030562002763728,
+   "new_ze": 0.003427827790224989,
+   "new_route": 0.06030562002763728
+  },
+  {
+   "threshold": 45,
+   "place": "Almelo",
+   "gemeente": "Almelo",
+   "corop": "Twente",
+   "province": "Overijssel",
+   "x": 241699,
+   "y": 484719,
+   "added_pop": 972355.0,
+   "added_share": 0.054572993845240746,
+   "full_pop": 972355.0,
+   "full_ze_share": 0.008515408467072211,
+   "full_route_share": 0.08334147507854642,
+   "new_ze": 0.008515408467072211,
+   "new_route": 0.08334147507854642
+  },
+  {
+   "threshold": 45,
+   "place": "Maastricht",
+   "gemeente": "Maastricht",
+   "corop": "Zuid-Limburg",
+   "province": "Limburg",
+   "x": 177089,
+   "y": 318918,
+   "added_pop": 649715.0,
+   "added_share": 0.036464966700598636,
+   "full_pop": 649715.0,
+   "full_ze_share": 0.031055924520751406,
+   "full_route_share": 0.10459970910322218,
+   "new_ze": 0.031055924520751406,
+   "new_route": 0.10459970910322218
+  },
+  {
+   "threshold": 45,
+   "place": "Middelburg",
+   "gemeente": "Middelburg (Z.)",
+   "corop": "Overig Zeeland",
+   "province": "Zeeland",
+   "x": 35245,
+   "y": 390974,
+   "added_pop": 361485.0,
+   "added_share": 0.020288185570236025,
+   "full_pop": 361485.0,
+   "full_ze_share": 0.0,
+   "full_route_share": 0.0,
+   "new_ze": 0.0,
+   "new_route": 0.0
+  },
+  {
+   "threshold": 55,
+   "place": "'s-Hertogenbosch",
+   "gemeente": "'s-Hertogenbosch",
+   "corop": "Noordoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 151532,
+   "y": 414381,
+   "added_pop": 3094187.5,
+   "added_share": 0.17365990342366816,
+   "full_pop": 4397820.0,
+   "full_ze_share": 0.04805164831666599,
+   "full_route_share": 0.14573811570278,
+   "new_ze": 0.06017896459086594,
+   "new_route": 0.15776354858908842
+  },
+  {
+   "threshold": 55,
+   "place": "Eindhoven",
+   "gemeente": "Eindhoven",
+   "corop": "Zuidoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 159561,
+   "y": 384577,
+   "added_pop": 2446862.5,
+   "added_share": 0.13732907441484887,
+   "full_pop": 2541355.0,
+   "full_ze_share": 0.06226107725996565,
+   "full_route_share": 0.11921199517580189,
+   "new_ze": 0.0646654644468171,
+   "new_route": 0.1238157027622108
+  },
+  {
+   "threshold": 55,
+   "place": "Valkenswaard",
+   "gemeente": "Valkenswaard",
+   "corop": "Zuidoost-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 159895,
+   "y": 370788,
+   "added_pop": 2180820.0,
+   "added_share": 0.12239755689802378,
+   "full_pop": 2180820.0,
+   "full_ze_share": 0.07255413101493934,
+   "full_route_share": 0.13869095111013288,
+   "new_ze": 0.07255413101493934,
+   "new_route": 0.13869095111013288
+  },
+  {
+   "threshold": 55,
+   "place": "Tilburg",
+   "gemeente": "Tilburg",
+   "corop": "Midden-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 132590,
+   "y": 398396,
+   "added_pop": 2218955.0,
+   "added_share": 0.1245378668879845,
+   "full_pop": 3124957.5,
+   "full_ze_share": 0.05540075345024692,
+   "full_route_share": 0.12242006491288282,
+   "new_ze": 0.07802096031690593,
+   "new_route": 0.17134304210765877
+  },
+  {
+   "threshold": 55,
+   "place": "Breda",
+   "gemeente": "Breda",
+   "corop": "West-Noord-Brabant",
+   "province": "Noord-Brabant",
+   "x": 111880,
+   "y": 399089,
+   "added_pop": 1439862.5,
+   "added_share": 0.08081164528437962,
+   "full_pop": 3423747.5,
+   "full_ze_share": 0.15261493436650922,
+   "full_route_share": 0.21236963298257247,
+   "new_ze": 0.07626596289576261,
+   "new_route": 0.17011520197241056
+  },
+  {
+   "threshold": 55,
+   "place": "Venlo",
+   "gemeente": "Venlo",
+   "corop": "Noord-Limburg",
+   "province": "Limburg",
+   "x": 208047,
+   "y": 373511,
+   "added_pop": 1143625.0,
+   "added_share": 0.0641854467619989,
+   "full_pop": 1143625.0,
+   "full_ze_share": 0.023773089955186358,
+   "full_route_share": 0.07180019674281342,
+   "new_ze": 0.023773089955186358,
+   "new_route": 0.07180019674281342
+  },
+  {
+   "threshold": 55,
+   "place": "Nijmegen",
+   "gemeente": "Nijmegen",
+   "corop": "Arnhem/Nijmegen",
+   "province": "Gelderland",
+   "x": 185742,
+   "y": 427990,
+   "added_pop": 2891495.0,
+   "added_share": 0.16228387660735472,
+   "full_pop": 3025280.0,
+   "full_ze_share": 0.014201991220647345,
+   "full_route_share": 0.09333350962555532,
+   "new_ze": 0.013927051577125328,
+   "new_route": 0.08949349730848574
+  },
+  {
+   "threshold": 55,
+   "place": "Arnhem",
+   "gemeente": "Arnhem",
+   "corop": "Arnhem/Nijmegen",
+   "province": "Gelderland",
+   "x": 189998,
+   "y": 445006,
+   "added_pop": 2645122.5,
+   "added_share": 0.14845632913124096,
+   "full_pop": 2948710.0,
+   "full_ze_share": 0.011939119140234204,
+   "full_route_share": 0.09650576014596213,
+   "new_ze": 0.012290546090020405,
+   "new_route": 0.09856348808041972
+  },
+  {
+   "threshold": 55,
+   "place": "Apeldoorn",
+   "gemeente": "Apeldoorn",
+   "corop": "Veluwe",
+   "province": "Gelderland",
+   "x": 190245,
+   "y": 466525,
+   "added_pop": 2701067.5,
+   "added_share": 0.1515962174854655,
+   "full_pop": 3092287.5,
+   "full_ze_share": 0.012773715251250086,
+   "full_route_share": 0.09914505038745589,
+   "new_ze": 0.01362609412759955,
+   "new_route": 0.10452904268404992
+  },
+  {
+   "threshold": 55,
+   "place": "Zwolle",
+   "gemeente": "Zwolle",
+   "corop": "Noord-Overijssel",
+   "province": "Overijssel",
+   "x": 204446,
+   "y": 502710,
+   "added_pop": 1748070.0,
+   "added_share": 0.09810965475680176,
+   "full_pop": 1748070.0,
+   "full_ze_share": 0.010395750742247164,
+   "full_route_share": 0.07533594192452248,
+   "new_ze": 0.010395750742247164,
+   "new_route": 0.07533594192452248
+  },
+  {
+   "threshold": 55,
+   "place": "Amersfoort",
+   "gemeente": "Amersfoort",
+   "corop": "Utrecht",
+   "province": "Utrecht",
+   "x": 155555,
+   "y": 465299,
+   "added_pop": 1730042.5,
+   "added_share": 0.09709786930134047,
+   "full_pop": 4848440.0,
+   "full_ze_share": 0.030269529993152435,
+   "full_route_share": 0.1354925501810892,
+   "new_ze": 0.009135613720472184,
+   "new_route": 0.0718739568536611
+  },
+  {
+   "threshold": 55,
+   "place": "Almere",
+   "gemeente": "Almere",
+   "corop": "Flevoland",
+   "province": "Flevoland",
+   "x": 145711,
+   "y": 487974,
+   "added_pop": 938215.0,
+   "added_share": 0.052656901461413316,
+   "full_pop": 5001537.5,
+   "full_ze_share": 0.04046305760978499,
+   "full_route_share": 0.1378826011001617,
+   "new_ze": 0.0,
+   "new_route": 0.003229536939827225
+  },
+  {
+   "threshold": 55,
+   "place": "Groningen",
+   "gemeente": "Groningen",
+   "corop": "Overig Groningen",
+   "province": "Groningen",
+   "x": 233714,
+   "y": 582460,
+   "added_pop": 1051100.0,
+   "added_share": 0.05899252210430608,
+   "full_pop": 1051100.0,
+   "full_ze_share": 0.01309104747407478,
+   "full_route_share": 0.12034773094853012,
+   "new_ze": 0.01309104747407478,
+   "new_route": 0.12034773094853012
+  },
+  {
+   "threshold": 55,
+   "place": "Enschede",
+   "gemeente": "Enschede",
+   "corop": "Twente",
+   "province": "Overijssel",
+   "x": 256221,
+   "y": 471065,
+   "added_pop": 1022267.5,
+   "added_share": 0.05737431080797614,
+   "full_pop": 1022267.5,
+   "full_ze_share": 0.002499345817019518,
+   "full_route_share": 0.05184797521196751,
+   "new_ze": 0.002499345817019518,
+   "new_route": 0.05184797521196751
+  },
+  {
+   "threshold": 55,
+   "place": "Almelo",
+   "gemeente": "Almelo",
+   "corop": "Twente",
+   "province": "Overijssel",
+   "x": 241699,
+   "y": 484719,
+   "added_pop": 1566215.0,
+   "added_share": 0.08790312340176554,
+   "full_pop": 1566215.0,
+   "full_ze_share": 0.008028910462484396,
+   "full_route_share": 0.07088745797990698,
+   "new_ze": 0.008028910462484396,
+   "new_route": 0.07088745797990698
+  },
+  {
+   "threshold": 55,
+   "place": "Maastricht",
+   "gemeente": "Maastricht",
+   "corop": "Zuid-Limburg",
+   "province": "Limburg",
+   "x": 177089,
+   "y": 318918,
+   "added_pop": 831587.5,
+   "added_share": 0.04667248023538639,
+   "full_pop": 831587.5,
+   "full_ze_share": 0.024263832729568446,
+   "full_route_share": 0.08172321012521232,
+   "new_ze": 0.024263832729568446,
+   "new_route": 0.08172321012521232
+  },
+  {
+   "threshold": 55,
+   "place": "Middelburg",
+   "gemeente": "Middelburg (Z.)",
+   "corop": "Overig Zeeland",
+   "province": "Zeeland",
+   "x": 35245,
+   "y": 390974,
+   "added_pop": 497917.5,
+   "added_share": 0.02794539922449893,
+   "full_pop": 533055.0,
+   "full_ze_share": 0.0,
+   "full_route_share": 0.0,
+   "new_ze": 0.0,
+   "new_route": 0.0
+  }
+ ],
+ "regions": [
+  {
+   "province": "Zuid-Holland",
+   "corop": "Groot-Rijnmond",
+   "pop": 1504517.5,
+   "today": 1398582.5,
+   "after1": 1398582.5,
+   "after2": 1398582.5,
+   "ze": 412702.5
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "Groot-Amsterdam",
+   "pop": 1475515.0,
+   "today": 1470765.0,
+   "after1": 1470765.0,
+   "after2": 1470765.0,
+   "ze": 91325.0
+  },
+  {
+   "province": "Utrecht",
+   "corop": "Utrecht",
+   "pop": 1395580.0,
+   "today": 767310.0,
+   "after1": 908627.5,
+   "after2": 1217110.0,
+   "ze": 27812.5
+  },
+  {
+   "province": "Zuid-Holland",
+   "corop": "Agglomeratie 's-Gravenhage",
+   "pop": 919000.0,
+   "today": 919000.0,
+   "after1": 919000.0,
+   "after2": 919000.0,
+   "ze": 74620.0
+  },
+  {
+   "province": "Noord-Brabant",
+   "corop": "Zuidoost-Noord-Brabant",
+   "pop": 804730.0,
+   "today": 0.0,
+   "after1": 584602.5,
+   "after2": 584602.5,
+   "ze": 63312.5
+  },
+  {
+   "province": "Gelderland",
+   "corop": "Arnhem/Nijmegen",
+   "pop": 762777.5,
+   "today": 0.0,
+   "after1": 482622.5,
+   "after2": 641742.5,
+   "ze": 18632.5
+  },
+  {
+   "province": "Gelderland",
+   "corop": "Veluwe",
+   "pop": 707780.0,
+   "today": 0.0,
+   "after1": 127437.5,
+   "after2": 707780.0,
+   "ze": 8152.5
+  },
+  {
+   "province": "Noord-Brabant",
+   "corop": "Noordoost-Noord-Brabant",
+   "pop": 668792.5,
+   "today": 0.0,
+   "after1": 664812.5,
+   "after2": 664812.5,
+   "ze": 13485.0
+  },
+  {
+   "province": "Noord-Brabant",
+   "corop": "West-Noord-Brabant",
+   "pop": 646405.0,
+   "today": 4847.5,
+   "after1": 4847.5,
+   "after2": 4847.5,
+   "ze": 14897.5
+  },
+  {
+   "province": "Overijssel",
+   "corop": "Twente",
+   "pop": 628220.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 2555.0
+  },
+  {
+   "province": "Limburg",
+   "corop": "Zuid-Limburg",
+   "pop": 597110.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 20177.5
+  },
+  {
+   "province": "Noord-Brabant",
+   "corop": "Midden-Noord-Brabant",
+   "pop": 503985.0,
+   "today": 26665.0,
+   "after1": 278830.0,
+   "after2": 278830.0,
+   "ze": 81430.0
+  },
+  {
+   "province": "Flevoland",
+   "corop": "Flevoland",
+   "pop": 451630.0,
+   "today": 125657.5,
+   "after1": 125657.5,
+   "after2": 333535.0,
+   "ze": 11817.5
+  },
+  {
+   "province": "Zuid-Holland",
+   "corop": "Agglomeratie Leiden en Bollenstreek",
+   "pop": 444787.5,
+   "today": 444787.5,
+   "after1": 444787.5,
+   "after2": 444787.5,
+   "ze": 24090.0
+  },
+  {
+   "province": "Groningen",
+   "corop": "Overig Groningen",
+   "pop": 413750.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 13057.5
+  },
+  {
+   "province": "Gelderland",
+   "corop": "Achterhoek",
+   "pop": 394715.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 82052.5,
+   "ze": 0.0
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "Kop van Noord-Holland",
+   "pop": 382977.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Zuid-Holland",
+   "corop": "Zuidoost-Zuid-Holland",
+   "pop": 379500.0,
+   "today": 379500.0,
+   "after1": 379500.0,
+   "after2": 379500.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Overijssel",
+   "corop": "Noord-Overijssel",
+   "pop": 379445.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 170080.0,
+   "ze": 4295.0
+  },
+  {
+   "province": "Zuid-Holland",
+   "corop": "Oost-Zuid-Holland",
+   "pop": 347347.5,
+   "today": 347347.5,
+   "after1": 347347.5,
+   "after2": 347347.5,
+   "ze": 32595.0
+  },
+  {
+   "province": "Frysl\u00e2n",
+   "corop": "Noord-Friesland",
+   "pop": 324077.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Limburg",
+   "corop": "Noord-Limburg",
+   "pop": 285262.5,
+   "today": 0.0,
+   "after1": 27760.0,
+   "after2": 27760.0,
+   "ze": 2810.0
+  },
+  {
+   "province": "Zeeland",
+   "corop": "Overig Zeeland",
+   "pop": 283635.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "Alkmaar en omgeving",
+   "pop": 256082.5,
+   "today": 32022.5,
+   "after1": 32022.5,
+   "after2": 32022.5,
+   "ze": 0.0
+  },
+  {
+   "province": "Gelderland",
+   "corop": "Zuidwest-Gelderland",
+   "pop": 249782.5,
+   "today": 3202.5,
+   "after1": 249782.5,
+   "after2": 249782.5,
+   "ze": 0.0
+  },
+  {
+   "province": "Zuid-Holland",
+   "corop": "Delft en Westland",
+   "pop": 244340.0,
+   "today": 244340.0,
+   "after1": 244340.0,
+   "after2": 244340.0,
+   "ze": 12252.5
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "Het Gooi en Vechtstreek",
+   "pop": 244310.0,
+   "today": 225920.0,
+   "after1": 225920.0,
+   "after2": 244310.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Limburg",
+   "corop": "Midden-Limburg",
+   "pop": 240165.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "Agglomeratie Haarlem",
+   "pop": 236677.5,
+   "today": 236677.5,
+   "after1": 236677.5,
+   "after2": 236677.5,
+   "ze": 69712.5
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "IJmond",
+   "pop": 201592.5,
+   "today": 201592.5,
+   "after1": 201592.5,
+   "after2": 201592.5,
+   "ze": 0.0
+  },
+  {
+   "province": "Drenthe",
+   "corop": "Noord-Drenthe",
+   "pop": 192712.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 702.5
+  },
+  {
+   "province": "Frysl\u00e2n",
+   "corop": "Zuidoost-Friesland",
+   "pop": 186555.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Noord-Holland",
+   "corop": "Zaanstreek",
+   "pop": 178560.0,
+   "today": 178560.0,
+   "after1": 178560.0,
+   "after2": 178560.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Drenthe",
+   "corop": "Zuidoost-Drenthe",
+   "pop": 166717.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Overijssel",
+   "corop": "Zuidwest-Overijssel",
+   "pop": 158700.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 138835.0,
+   "ze": 5725.0
+  },
+  {
+   "province": "Frysl\u00e2n",
+   "corop": "Zuidwest-Friesland",
+   "pop": 139202.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Groningen",
+   "corop": "Oost-Groningen",
+   "pop": 136712.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Drenthe",
+   "corop": "Zuidwest-Drenthe",
+   "pop": 133705.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Zeeland",
+   "corop": "Zeeuwsch-Vlaanderen",
+   "pop": 105630.0,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  },
+  {
+   "province": "Groningen",
+   "corop": "Delfzijl en omgeving",
+   "pop": 44527.5,
+   "today": 0.0,
+   "after1": 0.0,
+   "after2": 0.0,
+   "ze": 0.0
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+.venv/
+.cache/
+__pycache__/
+.wrangler/
+.dev.vars
+.env*
+node_modules/
+.DS_Store
+.pytest_cache/

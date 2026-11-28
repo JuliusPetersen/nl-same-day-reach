@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Same-day beyond the Randstad</title>
+<meta name="description" content="Where a next same-day origin would reach the most people in the Netherlands, and what the zero-emission zones mean for it. Independent analysis on public data, 28 November 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='12' cy='14' r='9' fill='%231f788c'/%3E%3Ccircle cx='22' cy='20' r='7' fill='%23d67e20'/%3E%3C/svg%3E">
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fbfbfa; --ink: #1d2329; --ink-2: #4b545d; --ink-3: #6b747c; --rule: #dfe2e4; --field: #f0f2f3;
+  --today: #1f788c; --new: #b8671a; --zone: #c4284a; --focus: #1f788c;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #17191b; --ink: #eceeef; --ink-2: #b9c0c6; --ink-3: #959da4; --rule: #33383d; --field: #22262a;
+    --today: #3ba3b9; --new: #e8963f; --zone: #c4284a; --focus: #5fb8cc;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #17191b; --ink: #eceeef; --ink-2: #b9c0c6; --ink-3: #959da4; --rule: #33383d; --field: #22262a;
+  --today: #3ba3b9; --new: #e8963f; --zone: #c4284a; --focus: #5fb8cc;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.62 "Newsreader", Georgia, serif; font-optical-sizing: auto; }
+.sans, figcaption, table, .meta, .controls, .note, footer, .kpis, .legend { font-family: "Public Sans", "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1rem 4rem; }
+h1 { font-weight: 500; font-size: clamp(2rem, 5.2vw, 3.05rem); line-height: 1.08; letter-spacing: -0.012em; margin: 0 0 1rem; }
+h2 { font-weight: 600; font-size: 1.45rem; line-height: 1.25; margin: 3.2rem 0 0.6rem; }
+p { margin: 0 0 1rem; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+.meta { font-size: 0.875rem; color: var(--ink-3); line-height: 1.5; margin-bottom: 2.2rem; }
+.lead { font-size: 1.3rem; line-height: 1.5; }
+.t { color: var(--today); } .n { color: var(--new); }
+.swatch { display: inline-block; width: 0.75em; height: 0.75em; border-radius: 2px; margin-right: 0.35em; vertical-align: -0.02em; }
+.swatch.t { background: var(--today); } .swatch.n { background: var(--new); } .swatch.z { background: var(--zone); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 1.6rem; align-items: start; margin: 2rem 0 0.6rem; }
+.mapwrap { position: relative; }
+.mapwrap img { width: 100%; height: auto; display: block; }
+.pin { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--paper); border: 2.5px solid var(--ink); }
+.pin.new { border-color: var(--new); width: 14px; height: 14px; margin: -7px 0 0 -7px; }
+.kpis { display: grid; gap: 0.2rem; font-size: 0.92rem; }
+.kpis div { padding: 0.75rem 0; border-top: 1px solid var(--rule); }
+.kpis b { display: block; font-family: "Newsreader", serif; font-size: clamp(2rem, 5vw, 2.7rem); font-weight: 500; line-height: 1.05; }
+.kpis span { color: var(--ink-2); }
+.legend { font-size: 0.82rem; color: var(--ink-2); line-height: 1.6; margin-top: 0.6rem; }
+.legend span { white-space: nowrap; margin-right: 0.9rem; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.88rem; line-height: 1.35; }
+th, td { text-align: left; padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-weight: 600; color: var(--ink-2); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td:first-child { white-space: nowrap; }
+tbody tr:hover { background: var(--field); }
+tr.hl td { font-weight: 600; }
+.bar { height: 0.55rem; background: var(--new); border-radius: 1px; min-width: 1px; }
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.controls { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 0.8rem 0; font-size: 0.9rem; }
+.controls button { font: inherit; padding: 0.4rem 0.75rem; border: 1px solid var(--rule); border-radius: 6px; background: var(--field); color: var(--ink); cursor: pointer; }
+.controls button[aria-pressed="true"] { border-color: var(--ink-2); font-weight: 600; background: var(--paper); }
+.note { font-size: 0.9rem; color: var(--ink-2); border-left: 3px solid var(--rule); padding: 0.2rem 0 0.2rem 0.9rem; margin: 1rem 0 1.4rem; }
+ul, ol { padding-left: 1.2rem; margin: 0 0 1rem; }
+li { margin-bottom: 0.4rem; }
+.timeline { list-style: none; padding: 0; margin: 1rem 0 1.4rem; font-family: "Public Sans", Arial, sans-serif; font-size: 0.92rem; }
+.timeline li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.8rem; padding: 0.55rem 0; border-top: 1px solid var(--rule); margin: 0; }
+.timeline b { font-weight: 600; }
+.dl { display: inline-block; font-family: "Public Sans", Arial, sans-serif; font-size: 0.95rem; font-weight: 600; padding: 0.6rem 0.9rem; border: 1.5px solid var(--ink); border-radius: 6px; text-decoration: none; margin: 0.3rem 0.6rem 0.3rem 0; }
+.dl:hover { background: var(--field); }
+details { border-top: 1px solid var(--rule); padding: 0.7rem 0; }
+details:last-of-type { border-bottom: 1px solid var(--rule); }
+summary { cursor: pointer; font-family: "Public Sans", Arial, sans-serif; font-weight: 600; font-size: 0.98rem; }
+details[open] summary { margin-bottom: 0.6rem; }
+footer { font-size: 0.82rem; color: var(--ink-3); border-top: 1px solid var(--rule); margin-top: 3.5rem; padding-top: 1.2rem; line-height: 1.55; }
+@media (max-width: 640px) {
+  main { padding-top: 2rem; }
+  body { font-size: 1.06rem; }
+  .lead { font-size: 1.15rem; }
+  .hero { grid-template-columns: 1fr; }
+  .hide-sm { display: none; }
+  .timeline li { grid-template-columns: 6rem 1fr; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Same-day beyond the Randstad: where the next site reaches the most people</h1>
+  <p class="meta">An outside-in memo on Amazon's same-day service in the Netherlands and the zero-emission zones. Public data as of 28 November 2026.<br>
+  By <a href="https://www.linkedin.com/in/julius-petersen-is">Julius Petersen</a>, MSc student at Nova SBE, Lisbon. Independent work, not affiliated with or endorsed by Amazon.</p>
+</header>
+
+<p class="lead">Amazon.nl customers in the Randstad can now order until 3 p.m. and get the parcel the same evening, between 6 and 10 p.m. Amazon plans to bring this to other regions in 2027 and 2028. In October, job ads pointed to a second Dutch delivery station in Valkenswaard, until they turned out to be ads for Amazon Mexico. So I asked a narrow question. If Amazon adds one more same-day origin, where does it reach the most people, and what do the zero-emission zones mean there?</p>
+
+<div class="hero">
+  <div>
+    <div class="mapwrap" id="map">
+      <img src="img/reach-map.png" width="530" height="610" alt="Map of the Netherlands. A teal area covers the Randstad from Amsterdam to Rotterdam and Utrecht, reached today. An orange circle covers north-east Brabant from 's-Hertogenbosch to Eindhoven and Nijmegen, the area the best new site would add. Red specks mark residents inside zero-emission zones, largest in Rotterdam.">
+    </div>
+    <p class="legend"><span><span class="swatch t"></span>reached today</span> <span><span class="swatch n"></span>added by the best new site</span> <span><span class="swatch z"></span>inside a zero-emission zone</span></p>
+  </div>
+  <div class="kpis">
+    <div><b class="t">39.3%</b><span>of Dutch residents live within 45 minutes' drive of Amazon's two Randstad same-day origins</span></div>
+    <div><b class="n">+2.5 million</b><span>people one more site would add, best placed in north-east Brabant between 's-Hertogenbosch and Uden. That lifts reach to 53.5%.</span></div>
+    <div><b>23.7%</b><span>of the people reached today live in a 2 km square that touches a zero-emission zone, although only 10.7% live inside one</span></div>
+  </div>
+</div>
+
+<h2>The answer: north-east Brabant, not Valkenswaard</h2>
+<p>The best single site sits on the A50 and A59 corridor in the municipality of Bernheze, between 's-Hertogenbosch, Oss and Uden. Within 45 minutes it reaches 2.53 million people who are outside today's same-day area, including Eindhoven, Tilburg and Nijmegen. A site in 's-Hertogenbosch itself adds 2.25 million. Valkenswaard, south of Eindhoven, adds 1.20 million, about half, because a large part of its circle falls in Belgium.</p>
+<p>The result holds when I change the drive time. At 55 minutes the best site moves a few kilometres east to Boekel and adds 3.36 million. At 35 minutes the first pick is east of Utrecht, and the second is Boxtel, again in north-east Brabant.</p>
+
+<div class="controls" role="group" aria-label="Drive-time threshold">
+  <span>Drive time:</span>
+  <button type="button" data-t="35" aria-pressed="false">35 min</button>
+  <button type="button" data-t="45" aria-pressed="true">45 min</button>
+  <button type="button" data-t="55" aria-pressed="false">55 min</button>
+</div>
+<div class="scroll">
+<table id="named">
+  <caption class="sans" style="text-align:left;font-size:0.85rem;color:var(--ink-3);padding-bottom:0.4rem">People one more site would add on top of today's same-day area, by town</caption>
+  <thead><tr><th>Site</th><th class="num">Adds</th><th class="hide-sm" style="width:30%"></th><th class="num">New area inside a zone</th><th class="num hide-sm">Route areas touching a zone</th></tr></thead>
+  <tbody></tbody>
+</table>
+</div>
+<p class="note">Sites are the centre of each municipality, not a plot. All numbers are in <a href="data/summary.json">summary.json</a>. The workbook has the same table with a scenario sheet.</p>
+
+<h3 class="sans">If Amazon adds sites one by one</h3>
+<p>Run the same search again after each pick and the next best areas are the Veluwe near Nunspeet (Zwolle, Apeldoorn, Amersfoort), central Limburg near Roermond, Drenthe for Groningen and Assen, and the Achterhoek for Twente. Five sites would bring 79.9% of residents within 45 minutes.</p>
+
+<h2>What the zero-emission zones mean</h2>
+<p>About 30 Dutch cities have or plan a zone where delivery vans need to be zero-emission. The rules for older vans tighten during the expansion years.</p>
+<ul class="timeline">
+  <li><b>1 Jan 2025</b><span>Vans registered from this date may enter only if they are zero-emission.</span></li>
+  <li><b>1 Jan 2027</b><span>Euro 5 diesel vans lose access. New zones start in Alphen aan den Rijn, a larger part of Amersfoort and Venlo.</span></li>
+  <li><b>1 Jan 2028</b><span>Euro 6 vans registered before 2025 lose access, or on 1 Jan 2029 if the draft decree of 22 October 2026 passes. Almere and Deventer start zones.</span></li>
+  <li><b>2029 and 2030</b><span>Planned zones in Breda and Apeldoorn.</span></li>
+</ul>
+<p>In today's same-day area 752,000 people live inside a zone, 10.7% of everyone reached. That number understates the effect on vans. A van that serves one street inside the zone needs to be zero-emission for its whole route. As a rough stand-in for route areas I used 2 km squares. 23.7% of the people reached today live in a square that touches a zone.</p>
+<p>The best new area is less exposed. 6.1% of the people it adds live inside a zone and 15.1% in a square that touches one, spread over 's-Hertogenbosch, Eindhoven, Tilburg and Nijmegen. Eindhoven or Tilburg as the site would put more of the new routes into zones. There 16.9% and 20.4% of the people added live in squares that touch one.</p>
+<p>For a site that opens in 2027 or 2028 this mostly decides how many vans must be electric from the first day, and so how large the grid connection for charging must be. In December 2025, 14,000 Dutch companies were on the waiting list for a new or heavier grid connection. I did not model grid capacity. It is the first thing I would check next to the ranking.</p>
+
+<h2>How it works</h2>
+<ol>
+  <li><strong>People.</strong> CBS counts residents in every 100 m square (1 January 2025). Squares with 1 to 4 residents are hidden, so I count them as 2.5. The grid holds 17.8 million people.</li>
+  <li><strong>Drive time.</strong> I sent 594 car routes from six places to the public OSRM router and fitted drive minutes against straight-line distance. Minutes = 12.8 + 0.88 per km. The fit is off by 4.9 minutes on average, 4.8% at the median. Times are free-flow, without traffic.</li>
+  <li><strong>Threshold.</strong> Amazon doesn't publish how far same-day reaches. I took the smallest drive time that reaches Amsterdam, Rotterdam, The Hague, Utrecht and Haarlem from the delivery station at Schiphol (DNL1) and the fulfilment centre in Waddinxveen. Utrecht is the furthest at 41 minutes, so the main case uses 45 minutes.</li>
+  <li><strong>Search.</strong> 5,828 candidate points on a 2.5 km grid. Each round picks the point that adds the most people not yet reached. This greedy method gets at least 63% of the best possible answer and is easy to rerun.</li>
+  <li><strong>Zones.</strong> The NDW publishes every zone polygon with its start date as open data. A resident counts as inside if their 100 m square's centre is inside.</li>
+</ol>
+<p><a class="dl" href="downloads/amazon-nl-same-day-reach.xlsx">Download the Excel model</a> <a class="dl" href="https://github.com/JuliusPetersen/nl-same-day-reach">Code on GitHub</a></p>
+<p class="note">The workbook has a scenario sheet with dropdowns for the drive time and the site, INDEX/MATCH lookups, a SUMIFS table for all 40 COROP regions, a fleet what-if with your own order and route inputs, and the 594 calibration routes with the fit redone in Excel by LINEST.</p>
+
+<h2>Notes</h2>
+<details>
+  <summary>What I changed while building it</summary>
+  <p>My first idea was a second delivery station for next-day parcels, because of the Valkenswaard news. Then I found that Amazon had announced the same-day expansion for 2027 and 2028, which is a sharper question with a date on it, so I reframed the work around it.</p>
+  <p>I also expected the zones to matter most in the new regions. The data says the opposite. Today's Randstad area has the most exposure, mainly Rotterdam, whose zone alone holds 413,000 residents. For the new region the zones are a smaller share, and the site choice can keep it smaller.</p>
+  <p>I first counted only people inside the zones. Thinking about how a route works changed that, and the 2 km route-area stand-in more than doubled the share in today's area.</p>
+</details>
+<details>
+  <summary>What exists already and why this is different</summary>
+  <p>Drive-time tools such as Maptive draw catchments for any address. NDW and sites like milieuzonekaart.nl publish the zones. An Apify tool checks single vans against the rules. TNO and CE Delft estimated the zones' effects for the whole country, and there are academic depot location studies. I found nothing that puts Amazon's sites, the Dutch population grid and the zone rules into one model to rank where same-day should go next (17 searches across news, code, product directories, forums and papers on 28 November 2026).</p>
+</details>
+<details>
+  <summary>Not validated yet</summary>
+  <ul>
+    <li>Where same-day parcels really leave from, and the drive time Amazon allows for the 6 to 10 p.m. window.</li>
+    <li>Residents are a stand-in for orders. Amazon has order density per postcode, and the model runs the same way on it.</li>
+    <li>Free-flow times. Evening traffic makes all catchments smaller, Randstad and Brabant alike.</li>
+    <li>Grid capacity and available land near the best area.</li>
+    <li>The 2 km squares are a rough stand-in for routes. Real routes would give a better share.</li>
+    <li>Nobody at Amazon has seen this yet.</li>
+  </ul>
+</details>
+<details>
+  <summary>What I would do next</summary>
+  <ol>
+    <li>Swap residents for Prime order density per postcode and rerun the ranking.</li>
+    <li>Overlay the grid operators' capacity map on the top three areas.</li>
+    <li>Replace free-flow times with real route times from a week of evening same-day routes.</li>
+    <li>Test the top area with a pilot. Run same-day from a temporary site in north-east Brabant for one quarter, measured on orders before 3 p.m. per 1,000 households and on-time delivery, with a stop rule if on-time falls below the Randstad level.</li>
+  </ol>
+</details>
+<details>
+  <summary>Sources</summary>
+  <ul class="sans" style="font-size:0.88rem">
+    <li>Same-day in the Randstad, expansion in 2027 and 2028, Waddinxveen: <a href="https://www.retaildetail.eu/news/algemeen/amazon-offers-faster-delivery-in-the-netherlands/">RetailDetail, 24 Sep 2026</a></li>
+    <li>Rozenburg delivery station: <a href="https://www.aboutamazon.eu/news/press-lounge/amazon-launches-its-first-delivery-station-in-rozenburg">Amazon, 23 Jul 2021</a>. Investment plan: <a href="https://www.aboutamazon.eu/news/job-creation-and-investment/amazon-to-invest-more-than-1-4-billion-in-the-netherlands">Amazon, 27 Oct 2025</a></li>
+    <li>Valkenswaard: <a href="https://noordbrabant.headliner.nl/item/nieuw-bezorgstation-van-amazon-in-valkenswaard-gemeente-weet-nog-van-niks-omroepbrabant-100732">Omroep Brabant, 7 Oct 2026</a>, correction in <a href="https://www.ed.nl/valkenswaard/komst-van-mogelijk-bezorgstation-van-amazon-in-valkenswaard-is-een-raadsel-tot-vacatures-een-fout-blijken~a321a6a8/">ED, 21 Oct 2026</a></li>
+    <li>Grid waiting list: <a href="https://www.kvk.nl/runnen-en-groeien/wat-betekent-netcongestie-voor-je-bedrijf/">KVK</a></li>
+    <li>Van rules: <a href="https://ondernemersplein.overheid.nl/duurzaam-ondernemen/duurzame-bedrijfsvoering/zero-emissiezone-in-veel-steden/">Ondernemersplein</a>, draft decree: <a href="https://www.taxence.nl/nieuws/overgangsregeling-nul-emissiezones-voor-bedrijfsautos-verlengd-tot-2029/">Taxence, 23 Oct 2026</a></li>
+    <li>Zones: <a href="https://data.overheid.nl/en/dataset/emissiezones-milieuzones-en-nul-emissiezones">NDW emission zones</a>, CC0, downloaded 28 Nov 2026</li>
+    <li>Residents: <a href="https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/kaart-van-100-meter-bij-100-meter-met-statistieken">CBS Vierkantstatistieken 100 m, 2025</a>. Boundaries: CBS/PDOK Gebiedsindelingen 2025. Source: CBS.</li>
+    <li>Routes: <a href="https://project-osrm.org">OSRM</a> on © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Geocoding: PDOK Locatieserver.</li>
+  </ul>
+</details>
+
+<footer>
+  Julius Petersen, MSc Impact Entrepreneurship &amp; Innovation, Nova SBE, Lisbon. <a href="https://www.linkedin.com/in/julius-petersen-is">LinkedIn</a>.<br>
+  Independent analysis on public data. Not affiliated with or endorsed by Amazon. All Amazon facts come from public sources linked above. Built with Claude Code.
+</footer>
+</main>
+<script id="data" type="application/json">{"named":[{"threshold":35,"place":"'s-Hertogenbosch","added_pop":1019660.0,"new_ze":0.0554,"new_route":0.1063},{"threshold":35,"place":"Eindhoven","added_pop":1018415.0,"new_ze":0.0622,"new_route":0.1328},{"threshold":35,"place":"Valkenswaard","added_pop":798407.5,"new_ze":0.0793,"new_route":0.1694},{"threshold":35,"place":"Tilburg","added_pop":1107970.0,"new_ze":0.0991,"new_route":0.2217},{"threshold":35,"place":"Breda","added_pop":977507.5,"new_ze":0.0985,"new_route":0.2088},{"threshold":35,"place":"Venlo","added_pop":358220.0,"new_ze":0.0078,"new_route":0.0684},{"threshold":35,"place":"Nijmegen","added_pop":1146255.0,"new_ze":0.0163,"new_route":0.1288},{"threshold":35,"place":"Arnhem","added_pop":1180055.0,"new_ze":0.0206,"new_route":0.1544},{"threshold":35,"place":"Apeldoorn","added_pop":845195.0,"new_ze":0.023,"new_route":0.1782},{"threshold":35,"place":"Zwolle","added_pop":495997.5,"new_ze":0.0087,"new_route":0.0436},{"threshold":35,"place":"Amersfoort","added_pop":1634925.0,"new_ze":0.0218,"new_route":0.1417},{"threshold":35,"place":"Almere","added_pop":914572.5,"new_ze":0.0129,"new_route":0.0862},{"threshold":35,"place":"Groningen","added_pop":579020.0,"new_ze":0.0226,"new_route":0.2079},{"threshold":35,"place":"Enschede","added_pop":540260.0,"new_ze":0.0047,"new_route":0.0832},{"threshold":35,"place":"Almelo","added_pop":641320.0,"new_ze":0.004,"new_route":0.0701},{"threshold":35,"place":"Maastricht","added_pop":568535.0,"new_ze":0.0355,"new_route":0.1195},{"threshold":35,"place":"Middelburg","added_pop":265075.0,"new_ze":0.0,"new_route":0.0},{"threshold":45,"place":"'s-Hertogenbosch","added_pop":2253490.0,"new_ze":0.0702,"new_route":0.1353},{"threshold":45,"place":"Eindhoven","added_pop":1785500.0,"new_ze":0.0886,"new_route":0.1694},{"threshold":45,"place":"Valkenswaard","added_pop":1200472.5,"new_ze":0.0755,"new_route":0.1486},{"threshold":45,"place":"Tilburg","added_pop":1869197.5,"new_ze":0.0926,"new_route":0.2038},{"threshold":45,"place":"Breda","added_pop":1203490.0,"new_ze":0.08,"new_route":0.1696},{"threshold":45,"place":"Venlo","added_pop":623357.5,"new_ze":0.0045,"new_route":0.0393},{"threshold":45,"place":"Nijmegen","added_pop":1765932.5,"new_ze":0.0106,"new_route":0.0836},{"threshold":45,"place":"Arnhem","added_pop":1933467.5,"new_ze":0.0168,"new_route":0.1329},{"threshold":45,"place":"Apeldoorn","added_pop":1861830.0,"new_ze":0.013,"new_route":0.1006},{"threshold":45,"place":"Zwolle","added_pop":1125722.5,"new_ze":0.0161,"new_route":0.1156},{"threshold":45,"place":"Amersfoort","added_pop":1419840.0,"new_ze":0.0035,"new_route":0.0429},{"threshold":45,"place":"Almere","added_pop":1032880.0,"new_ze":0.0048,"new_route":0.059},{"threshold":45,"place":"Groningen","added_pop":846630.0,"new_ze":0.0163,"new_route":0.1494},{"threshold":45,"place":"Enschede","added_pop":745370.0,"new_ze":0.0034,"new_route":0.0603},{"threshold":45,"place":"Almelo","added_pop":972355.0,"new_ze":0.0085,"new_route":0.0833},{"threshold":45,"place":"Maastricht","added_pop":649715.0,"new_ze":0.0311,"new_route":0.1046},{"threshold":45,"place":"Middelburg","added_pop":361485.0,"new_ze":0.0,"new_route":0.0},{"threshold":55,"place":"'s-Hertogenbosch","added_pop":3094187.5,"new_ze":0.0602,"new_route":0.1578},{"threshold":55,"place":"Eindhoven","added_pop":2446862.5,"new_ze":0.0647,"new_route":0.1238},{"threshold":55,"place":"Valkenswaard","added_pop":2180820.0,"new_ze":0.0726,"new_route":0.1387},{"threshold":55,"place":"Tilburg","added_pop":2218955.0,"new_ze":0.078,"new_route":0.1713},{"threshold":55,"place":"Breda","added_pop":1439862.5,"new_ze":0.0763,"new_route":0.1701},{"threshold":55,"place":"Venlo","added_pop":1143625.0,"new_ze":0.0238,"new_route":0.0718},{"threshold":55,"place":"Nijmegen","added_pop":2891495.0,"new_ze":0.0139,"new_route":0.0895},{"threshold":55,"place":"Arnhem","added_pop":2645122.5,"new_ze":0.0123,"new_route":0.0986},{"threshold":55,"place":"Apeldoorn","added_pop":2701067.5,"new_ze":0.0136,"new_route":0.1045},{"threshold":55,"place":"Zwolle","added_pop":1748070.0,"new_ze":0.0104,"new_route":0.0753},{"threshold":55,"place":"Amersfoort","added_pop":1730042.5,"new_ze":0.0091,"new_route":0.0719},{"threshold":55,"place":"Almere","added_pop":938215.0,"new_ze":0.0,"new_route":0.0032},{"threshold":55,"place":"Groningen","added_pop":1051100.0,"new_ze":0.0131,"new_route":0.1203},{"threshold":55,"place":"Enschede","added_pop":1022267.5,"new_ze":0.0025,"new_route":0.0518},{"threshold":55,"place":"Almelo","added_pop":1566215.0,"new_ze":0.008,"new_route":0.0709},{"threshold":55,"place":"Maastricht","added_pop":831587.5,"new_ze":0.0243,"new_route":0.0817},{"threshold":55,"place":"Middelburg","added_pop":497917.5,"new_ze":0.0,"new_route":0.0}],"marks":{"DNL1 delivery station, Rozenburg (Haarlemmermeer)":[0.364,0.4416],"Fulfilment centre run by Dragonfly, Waddinxveen":[0.3332,0.5348],"best_new_site":[0.5667,0.6423]}}</script>
+<script>
+(function () {
+  var fmt = function (n) { return (n / 1e6).toFixed(2) + ' M'; };
+  var pct = function (n) { return (n * 100).toFixed(1) + '%'; };
+  var data = null;
+  function render(t) {
+    var rows = data.named.filter(function (r) { return r.threshold === t; })
+      .sort(function (a, b) { return b.added_pop - a.added_pop; });
+    var max = rows[0].added_pop;
+    var tb = document.querySelector('#named tbody');
+    tb.innerHTML = '';
+    rows.forEach(function (r) {
+      var tr = document.createElement('tr');
+      if (r.place === "'s-Hertogenbosch" || r.place === 'Valkenswaard') tr.className = 'hl';
+      tr.innerHTML = '<td>' + r.place + '</td><td class="num">' + fmt(r.added_pop) + '</td>' +
+        '<td class="hide-sm"><div class="bar" style="width:' + (r.added_pop / max * 100).toFixed(1) + '%"></div></td>' +
+        '<td class="num">' + pct(r.new_ze) + '</td><td class="num hide-sm">' + pct(r.new_route) + '</td>';
+      tb.appendChild(tr);
+    });
+  }
+  document.querySelectorAll('.controls button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.controls button').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true');
+      if (data) render(+b.dataset.t);
+    });
+  });
+  var d = JSON.parse(document.getElementById('data').textContent);
+  data = d;
+  render(45);
+  var box = document.getElementById('map');
+  Object.keys(d.marks).forEach(function (k) {
+    var p = document.createElement('span');
+    p.className = 'pin' + (k === 'best_new_site' ? ' new' : '');
+    p.title = k === 'best_new_site' ? 'Best new site (Bernheze)' : k;
+    p.style.left = (d.marks[k][0] * 100) + '%';
+    p.style.top = (d.marks[k][1] * 100) + '%';
+    box.appendChild(p);
+  });
+})();
+</script>
+</body>
+</html>
